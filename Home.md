@@ -12,4 +12,4 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 2. Technical Data
 3. Pictures
 4. BT Protocol Analyse
-5. [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/Export-File)
+5. [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
