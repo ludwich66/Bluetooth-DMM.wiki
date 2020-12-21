@@ -2,10 +2,14 @@ Welcome to the Bluetooth-DMM wiki!
 
 Analyse the BT-Multimeter Zotek Family
 
-Multimeter: Aneng 9002, BSIDE ZT-300AB, ZOYI ZT-300AB
-Small-Multimeter: Aneng V05B, BSIDE ZT-5B
+Multimeter: Aneng 9002, BSIDE ZT-300AB, ZOYI ZT-300AB<br>
+Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
 Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
-Delivered Software Versions
-* 1.0.11
-* 1.0.13 (12/2020)
+1. Delivered Software Versions e-Bull
+> * 1.0.11
+> * 1.0.13 (12/2020)
+2. Technical Data
+3. Pictures
+
+4. BT Protocol Analyse
