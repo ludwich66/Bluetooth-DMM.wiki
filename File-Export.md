@@ -9,5 +9,7 @@ Comment:
 单位为 = the Unit is: °C
 
 There are Settings in Menu "Setting" for:
-Recording time xxx Minute
-Recording interval xx Second
+
+Recording time xxx Minute (value 1-999)
+
+Recording interval xx Second (value 1-99)
