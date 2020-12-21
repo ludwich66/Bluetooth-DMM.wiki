@@ -11,5 +11,5 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 > * 1.0.13 (12/2020)
 2. Technical Data
 3. Pictures
-
 4. BT Protocol Analyse
+5. File Export
