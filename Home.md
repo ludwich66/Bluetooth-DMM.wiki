@@ -7,7 +7,7 @@ Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
 Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 1. Delivered Software Versions e-Bull
-> Login
+> [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)
 
 > [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Managagement.png)
 
