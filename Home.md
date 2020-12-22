@@ -46,7 +46,8 @@ e-Bull (Android / Apple iOS)
 `Temperature extern` `Cr/Ni Sensor`<br>
 `DiodeTest: yes` `LED all Colors`<br>
 `Continuity Test: yes`<br>
-`Min / Max / Rel Funktion`	
+`Min / Max / Rel Funktion`
+`NCV Test: yes PowerCordSearcher`	
 `Bluetooth: yes`
 `Counts: 6000` <br>
 `Power: 2 AA Mignon` <br>
