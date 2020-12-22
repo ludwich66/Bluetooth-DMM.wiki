@@ -34,9 +34,14 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 `Capacitance` `9.999nF` `±(5.0%+20)`<br>
 `Capacitance` `99.99nF/999.9nF/9.999uF/99.99uF/999.9uF` `±(2.0%+5)`<br>
 `Capacitance` `9.999mF` `±(5.0%+5)`<br>
-`Frequency`   `99.99Hz/999.9Hz/9.999kHz/99.99kHz/999.9kHz/9.999MHz` `±(0.1%+2)`<br>
-`Duty Cycle`  `1%~99%` `±(0.1%+2)`<br>
-`Temperature intern` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5)`<br>
+`Frequency`   `99.99Hz` `Res. 0,01 Hz`
+`Frequency`   `999.9Hz` `Res. 0,1 Hz`
+`Frequency`   `9.999kHz` `Res. 0,001 kHz`
+`Frequency`   `99.99kHz` `Res. 0,01 kHz`
+`Frequency`   `999.9kHz` ` Res. 0,1 kHz`
+`Frequency`   `9.999MHz` `Res. 0,001 MHz` `±(0.1%+2)`<br>
+`Duty Cycle`  `1%~99%` `Res. 0,1%` `±(0.1%+2)`<br>
+`Temperature intern` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5) Res. 1°C`<br>
 `Temperature extern` `Cr/Ni Sensor`<br>
 `DiodeTest: yes` `LED all Colors`<br>
 `Continuity Test: yes`<br>
