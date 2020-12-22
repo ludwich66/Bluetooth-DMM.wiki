@@ -9,7 +9,7 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 1. Delivered Software Versions e-Bull
 > [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)
 
-> [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Managagement.png)
+> [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)
 
 > > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)
 
