@@ -6,7 +6,8 @@ Multimeter: Aneng 9002, BSIDE ZT-300AB, ZOYI ZT-300AB<br>
 Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
 Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
-1. Delivered Software Versions e-Bull
+1. Delivered Software Versions<br>
+e-Bull (Android / Apple iOS)
 
 > * 1.0.11
 > * 1.0.13 (12/2020)
@@ -62,5 +63,6 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 > [Blob_BT-Modul](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)
 
 4. BT Protocol Analyse
+toDo
 
 5. [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
