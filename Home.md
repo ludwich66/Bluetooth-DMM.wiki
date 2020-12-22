@@ -30,21 +30,25 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 `DC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.2%+3)`<br>
 `AC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.5%+3)`<br>
 `Resistance`  `600Ω/6kΩ/60kΩ/600kΩ/6MΩ` `±(0.5%+3)`<br>
-`Resistance`  `60MΩ` `	±(1.5%+3)`<br>
-`Capacitance` `9.999nF` `	±(5.0%+20)`<br>
+`Resistance`  `60MΩ` `±(1.5%+3)`<br>
+`Capacitance` `9.999nF` `±(5.0%+20)`<br>
 `Capacitance` `99.99nF/999.9nF/9.999uF/99.99uF/999.9uF` `±(2.0%+5)`<br>
-`Capacitance` `9.999mF	±(5.0%+5)`<br>
+`Capacitance` `9.999mF` `±(5.0%+5)`<br>
 `Frequency`   `99.99Hz/999.9Hz/9.999kHz/99.99kHz/999.9kHz/9.999MHz` `±(0.1%+2)`<br>
 `Duty Cycle`  `1%~99%` `±(0.1%+2)`<br>
-`Temperature` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5)`<br>
-`Diode: yes`<br>
-`Continuity: yes`<br>	
+`Temperature intern` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5)`<br>
+`Temperature extern` `Cr/Ni Sensor`<br>
+`DiodeTest: yes` `LED all Colors`<br>
+`Continuity Test: yes`<br>
+`Min / Max / Rel Funktion`	
 `Bluetooth: yes`
 `Counts: 6000` <br>
 `Power: 2 AA Mignon` <br>
 `Low Battery Indication: yes`<br>
 `TimeOut: 15 Min`<br>
 `Update Rate: 1/3 Second`<br>
+`Fuse 20mm Ceramic 10A`
+`Fuse 20mm Ceramic 600mA` 
 
 
 3. Pictures
