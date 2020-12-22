@@ -21,12 +21,32 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 > > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)
 
-2. Technical Data
+> > Remote Assistance
+
+2. Technical Data<br>
+`Function`    `Range`                         `Accuracy`<br>
+`DC Voltage`  `60mV/600mV/6V/60V/600V/1000V` `±(0.5%+3)`<br>
+`AC Voltage`  `60mV/600mV/6V/60V/600V/750V` `±(1%+3)`<br>
+`DC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.2%+3)`<br>
+`AC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.5%+3)`<br>
+`Resistance`  `600Ω/6kΩ/60kΩ/600kΩ/6MΩ` `±(0.5%+3)`<br>
+`Resistance`  `60MΩ` `	±(1.5%+3)`<br>
+`Capacitance` `9.999nF` `	±(5.0%+20)`<br>
+`Capacitance` `99.99nF/999.9nF/9.999uF/99.99uF/999.9uF` `±(2.0%+5)`<br>
+`Capacitance` `9.999mF	±(5.0%+5)`<br>
+`Frequency`   `99.99Hz/999.9Hz/9.999kHz/99.99kHz/999.9kHz/9.999MHz` `±(0.1%+2)`<br>
+`Duty Cycle`  `1%~99%` `±(0.1%+2)`<br>
+`Temperature` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5)`<br>
+`Diode: yes`<br>
+`Continuity: yes`<br>	
+`Bluetooth: yes`
+`Counts: 6000` <br>
+`Power: 2 AA Mignon` <br>
+`TimeOut: 15 Min`<br>
 
 3. Pictures
 
-> [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)
-
+> [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
 > [Blob_BT-Modul](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)
 
 4. BT Protocol Analyse
