@@ -7,6 +7,14 @@ Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
 Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 1. Delivered Software Versions e-Bull
+> Login
+
+> Management
+
+> > Meassure
+
+> > Settings
+
 > * 1.0.11
 > * 1.0.13 (12/2020)
 2. Technical Data
