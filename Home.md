@@ -7,6 +7,10 @@ Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
 Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 1. Delivered Software Versions e-Bull
+
+> * 1.0.11
+> * 1.0.13 (12/2020)
+
 > [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)
 
 > [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)
@@ -17,10 +21,8 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 > > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)
 
-> * 1.0.11
-> * 1.0.13 (12/2020)
-
 2. Technical Data
 3. Pictures
+
 4. BT Protocol Analyse
 5. [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
