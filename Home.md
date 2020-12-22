@@ -42,7 +42,10 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 `Bluetooth: yes`
 `Counts: 6000` <br>
 `Power: 2 AA Mignon` <br>
+`Low Battery Indication: yes`<br>
 `TimeOut: 15 Min`<br>
+`Update Rate: 1/3 Second`<br>
+
 
 3. Pictures
 
