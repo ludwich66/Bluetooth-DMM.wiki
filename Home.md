@@ -13,10 +13,13 @@ Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ
 
 > > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)
 
+> > [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)
+
 > > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Settings.png)
 
 > * 1.0.11
 > * 1.0.13 (12/2020)
+
 2. Technical Data
 3. Pictures
 4. BT Protocol Analyse
