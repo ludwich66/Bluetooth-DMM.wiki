@@ -47,16 +47,16 @@ Bluetooth DMM (Android)
 `Temperature extern` `Cr/Ni Sensor`<br>
 `DiodeTest: yes` `LED all Colors`<br>
 `Continuity Test: yes`<br>
-`Min / Max / Rel Funktion`
-`NCV Test: yes PowerCordSearcher`	
-`Bluetooth: yes`
+`Min / Max / Rel Funktion`<br>
+`NCV Test: yes PowerCordSearcher`<br>	
+`Bluetooth: yes`<br>
 `Counts: 6000` <br>
 `Power: 2 AA Mignon` <br>
 `Low Battery Indication: yes`<br>
 `TimeOut: 15 Min`<br>
 `Update Rate: 1/3 Second`<br>
-`Fuse 20mm Ceramic 10A`
-`Fuse 20mm Ceramic 600mA` 
+`Fuse 20mm Ceramic 10A`<br>
+`Fuse 20mm Ceramic 600mA` <br>
 
 
 3. Pictures
