@@ -67,3 +67,6 @@ e-Bull (Android / Apple iOS)
 toDo
 
 5. [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
+
+6. YouTube<br>
+[Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)
