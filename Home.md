@@ -24,7 +24,7 @@ e-Bull (Android / Apple iOS)
 
 > > Remote Assistance
 
-2. Technical Data<br>
+2. Technical Data "Multimeter"<br>
 `Function`    `Range`                         `Accuracy`<br>
 `DC Voltage`  `60mV/600mV/6V/60V/600V/1000V` `±(0.5%+3)`<br>
 `AC Voltage`  `60mV/600mV/6V/60V/600V/750V` `±(1%+3)`<br>
