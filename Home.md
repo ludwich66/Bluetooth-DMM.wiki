@@ -11,7 +11,7 @@ e-Bull (Apple iOS) <br>
 Bluetooth DMM (Android)
 
 > * 1.0.11
-> * 1.0.13 (12/2020)
+> * 1.0.13 (22/12/2020)
 
 > [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)
 
