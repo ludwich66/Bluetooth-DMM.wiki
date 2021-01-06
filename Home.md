@@ -58,18 +58,17 @@ Bluetooth DMM (Android)
 `Fuse 20mm Ceramic 10A`<br>
 `Fuse 20mm Ceramic 600mA` <br>
 
-3. Pictures
-
+3. Pictures<br>
 > [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
 > [Blob_BT-Modul ZT-300AB](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)
 
 4. BT Protocol Analyse<br>
 > [BT Analyses](https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses)
 
-5. File Export
+5. File Export<br>
 > [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
 
 6. YouTube / Web<br>
-[Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)
-[Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)
-[myskume-Blog (rus)](https://mysku.me/blog/aliexpress/82493.html)
+[Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)<br>
+[Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)<br>
+[myskume-Blog (rus)](https://mysku.me/blog/aliexpress/82493.html)<br>
