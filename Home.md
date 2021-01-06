@@ -72,3 +72,4 @@ Bluetooth DMM (Android)
 
 6. YouTube<br>
 [Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)
+[Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)
