@@ -1,5 +1,5 @@
 
-| Part | Nr. | Wert     | Code |<br>
+| Part | Nr. | Wert     | Code |
 |------|-----|----------|------|<br>
 | R    |  4  | 1M       | 01E  |<br>
 | R    |  2  | 		|      | ?<br>
