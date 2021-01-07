@@ -1,6 +1,6 @@
                            BluetoothModul BK3432
 
-|        |    |    |    |    |    |    |    |    |    |    |        |
+|        | Fnc|  A |  N |  T |  E |  N |  N |  A |    |Fnc |        |
 | PIN 01 |    |    |    |    |    |    |    |    |    |    | PIN 26 |
 | PIN 02 |    |    |    |    |    |    |    |    |    | nc | PIN 25 |
 | PIN 03 |    |    |    |    |    |    |    |    |    | nc | PIN 24 |
