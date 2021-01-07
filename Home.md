@@ -13,34 +13,29 @@ Bluetooth DMM (Android)
 > * 1.0.11
 > * 1.0.13 (22/12/2020)
 
-> [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)
-
-> [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)
-
-> > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)
-
-> > [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)
-
-> > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)
-
+> [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)<br>
+> [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)<br>
+> > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)<br>
+> > [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)<br>
+> > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)<br>
 > > Remote Assistance
 
 2. Technical Data<br>
 [Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))<br>
 
 3. Partlist Multimeter<br>
-> [Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)
+[Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)<br>
 
 4. Pictures<br>
-> [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
-> [Blob_BT-Modul ZT-300AB](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)<br>
-> [Beken BK3432 BT Chip](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg)
+[Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
+[Blob_BT-Modul ZT-300AB](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)<br>
+[Beken BK3432 BT Chip](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg)
 
 5. BT Protocol Analyse<br>
-> [BT Analyses](https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses)
+BT Analyses](https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses)<br>
 
 6. File Export<br>
-> [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
+[File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)<br>
 
 7. Sources YouTube / Web<br>
 [Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)<br>
