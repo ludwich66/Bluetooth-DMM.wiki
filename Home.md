@@ -10,15 +10,15 @@ Analyse the BT-Multimeter Zotek Family
 e-Bull (Apple iOS) <br>
 Bluetooth DMM (Android)
 
-> * 1.0.11
-> * 1.0.13 (22/12/2020)
+* 1.0.11
+* 1.0.13 (22/12/2020) (Chinese/English)
 
-> [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)<br>
-> [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)<br>
-> > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)<br>
-> > [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)<br>
-> > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)<br>
-> > Remote Assistance
+[Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)<br>
+[Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)<br>
+> [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)<br>
+> [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)<br>
+> [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)<br>
+> Remote Assistance
 
 2. Technical Data<br>
 [Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))<br>
