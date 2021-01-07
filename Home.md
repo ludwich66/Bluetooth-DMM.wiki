@@ -59,7 +59,7 @@ Bluetooth DMM (Android)
 `Fuse 20mm Ceramic 600mA` <br>
 
 3. Partlist Multimeter<br>
-> 
+> [Parts](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)
 
 4. Pictures<br>
 > [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
