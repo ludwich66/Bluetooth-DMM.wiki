@@ -25,38 +25,8 @@ Bluetooth DMM (Android)
 
 > > Remote Assistance
 
-2. Technical Data "Multimeter"<br>
-`Function`    `Range`                         `Accuracy`<br>
-`DC Voltage`  `60mV/600mV/6V/60V/600V/1000V` `±(0.5%+3)`<br>
-`AC Voltage`  `60mV/600mV/6V/60V/600V/750V` `±(1%+3)`<br>
-`DC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.2%+3)`<br>
-`AC Current`  `600uA/6000uA/60mA/600mA/6A/10A` `±(1.5%+3)`<br>
-`Resistance`  `600Ω/6kΩ/60kΩ/600kΩ/6MΩ` `±(0.5%+3)`<br>
-`Resistance`  `60MΩ` `±(1.5%+3)`<br>
-`Capacitance` `9.999nF` `±(5.0%+20)`<br>
-`Capacitance` `99.99nF/999.9nF/9.999uF/99.99uF/999.9uF` `±(2.0%+5)`<br>
-`Capacitance` `9.999mF` `±(5.0%+5)`<br>
-`Frequency`   `99.99Hz` `Res. 0,01 Hz`<br>
-`Frequency`   `999.9Hz` `Res. 0,1 Hz`<br>
-`Frequency`   `9.999kHz` `Res. 0,001 kHz`<br>
-`Frequency`   `99.99kHz` `Res. 0,01 kHz`<br>
-`Frequency`   `999.9kHz` ` Res. 0,1 kHz`<br>
-`Frequency`   `9.999MHz` `Res. 0,001 MHz` `±(0.1%+2)`<br>
-`Duty Cycle`  `1%~99%` `Res. 0,1%` `±(0.1%+2)`<br>
-`Temperature intern` `(-20~1000)°C/(-4~1832)°F` `±(2.5%+5) Res. 1°C`<br>
-`Temperature extern` `Cr/Ni Sensor`<br>
-`DiodeTest: yes` `LED all Colors`<br>
-`Continuity Test: yes`<br>
-`Min / Max / Rel Funktion`<br>
-`NCV Test: yes PowerCordSearcher`<br>	
-`Bluetooth: yes`<br>
-`Counts: 6000` <br>
-`Power: 2 AA Mignon` <br>
-`Low Battery Indication: yes`<br>
-`TimeOut: 15 Min`<br>
-`Update Rate: 1/3 Second`<br>
-`Fuse 20mm Ceramic 10A`<br>
-`Fuse 20mm Ceramic 600mA` <br>
+2. Technical Data<br>
+[Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))<br>
 
 3. Partlist Multimeter<br>
 > [Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)
