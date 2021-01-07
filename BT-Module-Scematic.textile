@@ -1,16 +1,20 @@
                            BluetoothModul BK3432
 
 |        | Fnc|  A |  N |  T |  E |  N |  N |  A |    |Fnc |        |
-| PIN 01 |    |    |    |    |    |    |    |    |    |    | PIN 26 |
-| PIN 02 |    |    |    |    |    |    |    |    |    | nc | PIN 25 |
-| PIN 03 |    |    |    |    |    |    |    |    |    | nc | PIN 24 |
+| PIN 01 |  ? |    |    |    |    |    |    |    |    |  ? | PIN 26 |
+| PIN 02 |  ? |    |    |    |    |    |    |    |    | nc | PIN 25 |
+| PIN 03 |  ? |    |    |    |    |    |    |    |    | nc | PIN 24 |
 | PIN 04 | nc |    |    |    |    |    |    |    |    |Vdd | PIN 23 |
 | PIN 05 | nc |    |    |    |    |    |    |    |    |  ? | PIN 22 |
 | PIN 06 | nc |    |    |    |    |    |    |    |    |Von | PIN 21 |
 | PIN 07 | nc |    |    |    |    |    |    |    |    |  ? | PIN 20 |
 | PIN 08 |    |    |    |    |    |    |    |    |    |  ? | PIN 19 |
-| PIN 09 |    |    |    | nc | nc | nc | nc | nc |    |    | PIN 18 |
+| PIN 09 |  ? |  ? |    | nc | nc | nc | nc | nc |  ? |  ? | PIN 18 |
 |        |    | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |    |        |
 |        |    |  P |    |    |    |    |    |    |    |    |        |
 |        |    |  I |    |    |    |    |    |    |    |    |        |
 |        |    |  N |    |    |    |    |    |    |    |    |        |
+
+nc = not connected
+mnt = Mountpoint
+? = to analyze
