@@ -20,4 +20,4 @@ mnt = Mountpoint
 ? = to analyze
 
 Back / Zurück
-[[https://github.com/ludwich66/Bluetooth-DMM/wiki|Back]]
+[https://github.com/ludwich66/Bluetooth-DMM/wiki]
