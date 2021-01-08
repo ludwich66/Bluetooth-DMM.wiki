@@ -29,6 +29,8 @@ Bluetooth DMM (Android)
 ## 4. Pictures<br>
 [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
 [Blob_BT-Modul ZT-300AB](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)<br>
+[BT_Modul_open_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_1.jpg)
+[BT_Modul_open_2](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_2.jpg)
 [Beken BK3432 BT Chip](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg)<br>
 [BT-Module-Scematic](https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic)<br>
 
