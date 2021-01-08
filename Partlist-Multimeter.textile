@@ -64,6 +64,6 @@
 | Display LED| |                |      |
 | Beeper     | |                |      |
 | Quarz      | | 8 Mhz          |      |
-| Fuse1      | | 600mA / 250V   | 20mm |
-| Fuse2      | | 10A / 250V     | 20mm |
+| Fuse1      | | 600mA / 250V   | 20mm Cer |
+| Fuse2      | | 10A / 250V     | 20mm Cer |
 | BT Modul   | | BK3432 Beken   |      |
