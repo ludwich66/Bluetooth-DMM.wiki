@@ -1,3 +1,5 @@
+* ToDo Partial filed
+
 | Part | Nr. | Wert           | Code |
 |------|-----|----------------|------|
 | R    |  1  |                |      |
