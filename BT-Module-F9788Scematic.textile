@@ -1,0 +1,33 @@
+## BluetoothModul F9788 (BK3432)
+
+|        |    |  A |  N |  T |  E |  N |  N |  A |    |    |        |
+| PIN 01 | RF |    |    |    |    |    |    |    |    | P02| PIN 26 |
+| PIN 02 | GND|    |    |    |    |    |    |    |    | P03| PIN 25 |
+| PIN 03 |VCC3|    |    |    |    |    |    |    |    | P04| PIN 24 |
+| PIN 04 | nc |    |    |    |    |    |    |    |    |00TX| PIN 23 |
+| PIN 05 | P31|    |    |    |    |    |    |    |    |01RX| PIN 22 |
+| PIN 06 | P32|    |    |    |    |    |    |    |    | P05| PIN 21 |
+| PIN 07 | P35|    |    |    |    |    |    |    |    | P06| PIN 20 |
+| PIN 08 |RSTN|    |    |    |    |    |    |    |    | P07| PIN 19 |
+| PIN 09 | P14|    |    |    |    |    |    |    |    | P10| PIN 18 |
+|        |    | GND| P17| P16| P34| P33| P13| P12| P11|    |       |
+|        |    | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |    |        |
+|        |    |  P |    |    |    |    |    |    |    |    |        |
+|        |    |  I |    |    |    |    |    |    |    |    |        |
+|        |    |  N |    |    |    |    |    |    |    |    |        |
+
+nc = not connected
+mnt = Mountpoint
+? = to analyze
+
+Model F-9788
+Bluetooth specification Bluetooth V5.0
+Service voltage DC1.2V-3.6V
+Bluetooth Profile ATT,GATT,SMP,L2CAP,GAP
+Supply voltage 10mA
+Standby current <500uA
+Temperature range -20oC to +105oC
+The wireless transmission range 0~100(meter)
+Frequency range 2.402GHz-2.480GHz
+The external interface SPI, UART, GPIO,I2C
+
