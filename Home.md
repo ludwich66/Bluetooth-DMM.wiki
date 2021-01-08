@@ -27,6 +27,7 @@ Bluetooth DMM (Android)
 [Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)<br>
 
 ## 4. Pictures<br>
+Cover:<br>
 [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
 PCB:<br>
 [PCB_Akku](https://github.com/ludwich66/Bluetooth-DMM/blob/main/akku.jpg)<br>
