@@ -3,7 +3,7 @@
 Analyse the BT-Multimeter Zotek Family
 
 1. Multimeter: Aneng 9002, BSIDE ZT-300AB, ZOYI ZT-300AB<br>
-2. Small-Multimeter: Aneng V05B, BSIDE ZT-5B<br>
+2. Small-Multimeter: Aneng V05B, BSIDE ZT-5B, ZOYI ZT-5B<br>
 3. Clamp-Multimeter: Aneng ST207, BSIDE ZT-5BQ, ZOYI ZT-5BQ<br>
 
 ## 1. Delivered Software Versions<br>
