@@ -19,7 +19,7 @@
 
 nc = not connected
 mnt = Mountpoint
-? = to analyze
+<- -> V = used pins
 
 Model F-9788
 Bluetooth specification Bluetooth V5.0
