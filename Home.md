@@ -8,7 +8,8 @@ Analyse the BT-Multimeter Zotek Family
 
 ## 1. Delivered Software Versions<br>
 e-Bull (Apple iOS) <br>
-Bluetooth DMM (Android)
+
+Bluetooth DMM (Android)<br>
 [apkpure (Android)](https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions)
 * 1.0.11
 * 1.0.13 (22/12/2020) (Chinese/English)
