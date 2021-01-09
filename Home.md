@@ -49,4 +49,4 @@ PCB:<br>
 [Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)<br>
 [Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)<br>
 [mysku.me-Blog (rus)](https://mysku.me/blog/aliexpress/82493.html)<br>
-[F-9788 FCCID UserManual](https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443)
+[F-9788 FCCID UserManual](https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443)<br>
