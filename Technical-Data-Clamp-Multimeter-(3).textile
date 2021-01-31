@@ -1,4 +1,4 @@
-todo wrong info
+|todo wrong info|
 | Function     | Range                            | Accuracy   |
 | DC Voltage   | 60mV/600mV/6V/60V/600V/1000V     | ±(0.5%+3)  |
 | AC Voltage   | 60mV/600mV/6V/60V/600V/750V      | ±(1%+3)    |
