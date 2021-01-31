@@ -1,0 +1,33 @@
+| Function     | Range                            | Accuracy   |
+| DC Voltage   | 6V/60V/600V                      | ±(0.5%+3)  |
+| AC Voltage   | 6V/60V/600V                      | ±(1.0%+3)  |
+| DC Current   | 1A/10A                           | ±(2.0%+3)  |
+| AC Current   | 1A/10A                           | ±(1.0%+4)  |
+| Resistance   | 6kΩ/60MΩ (max.40MΩ)              | ±(1.5%+3)  |
+| Resistance   | 60kΩ/600KΩ/6MΩ                   | ±(1.0%+3)  |
+| Capacitance  | 6nF                              | ±(5.0%+20) |
+| Capacitance  | 60nF                             | ±(3.5%+4)  |
+| Capacitance  | 600nF                            | ±(3.5%+4)  |
+| Capacitance  | 6µF                              | ±(3.5%+4)  |
+| Capacitance  | 60µF                             | ±(3.5%+4)  |
+| Capacitance  | 600µF                            | ±(3.5%+4)  |
+| Capacitance  | 6mF                              | ±(5.0%+5)  |
+| Frequency    | 6Hz                              | ±(0.1%+2)  |
+| Frequency    | 60Hz                             | ±(0.1%+2)  |
+| Frequency    | 600Hz                            | ±(0.1%+2)  |
+| Frequency    | 6kHz                             | ±(0.1%+2)  |
+| Frequency    | 60kHz                            | ±(0.1%+2)  |
+| Frequency    | 600KHz                           | ±(0.1%+2)  |
+| Frequency    | 6MHz                             | ±(0.1%+2)  |
+| Frequency    | 10MHz                            | ±(0.1%+2)  |
+| DiodeTest    | yes   LED all Colors             |            |
+| Continuity   | yes                              |            |
+| NCV Test:    | yes PowerCordSearcher            |            |
+| Bluetooth:   | yes                              |            |
+| Counts:      | 6000                             |            |
+| Power:       | 2 AAA Micro                      |            |
+| Low Bat Ind. | yes                              |            |
+| TimeOut:     | 15 Min                           |            |
+?| Update Rate: | 1/3 Second                       |            |
+|Flashlight    | yes                              |            |
+| Fuse         |          10mm Ceramic 10A        |            |
