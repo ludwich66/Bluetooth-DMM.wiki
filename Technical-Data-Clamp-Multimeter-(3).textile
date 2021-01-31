@@ -1,9 +1,9 @@
 |todo wrong info|† = OK
 | Function     | Range                            | Accuracy   |
-| DC Voltage   | 6V/60V/600V                      | ±(0.5%+3)  |†
+| DC Voltage   | 6V/60V/600V                      | ±(0.5%+3)  |
 | AC Voltage   | 60mV/600mV/6V/60V/600V/750V      | ±(1%+3)    |
 | DC Current   | 600uA/6000uA/60mA/600mA/6A/10A   | ±(1.2%+3)  |
-| AC Current   | 6A                               | ±(5%+30)   |†
+| AC Current   | 6A                               | ±(5%+30)   |
 | AC Current   | 60A/600A                         | ±(2.5%+30) |†
 | Resistance   | 6kΩ                              | ±(1.5%+3)  |†
 | Resistance   | 60kΩ/600kΩ/6MΩ/60MΩ              | ±(0.5%+3)  |†
