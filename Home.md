@@ -43,6 +43,7 @@ PCB:<br>
 
 ## 5. BT Protocol Analyse<br>
 [BT Analyses](https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses)<br>
+[BT Module F-9788 V2.0 FCCID UserManual](https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443)<br>
 
 ## 6. File Export<br>
 [File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)<br>
@@ -53,4 +54,3 @@ PCB:<br>
 [mysku.me-Blog 1(rus)](https://mysku.me/blog/aliexpress/82493.html)<br>
 [mysku.me-Blog 2(rus)](https://mysku.ru/blog/china-stores/83832.html)<br>
 
-[F-9788 FCCID UserManual](https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443)<br>
