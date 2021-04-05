@@ -53,4 +53,5 @@ PCB:<br>
 [Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)<br>
 [mysku.me-Blog 1(rus)](https://mysku.me/blog/aliexpress/82493.html)<br>
 [mysku.me-Blog 2(rus)](https://mysku.ru/blog/china-stores/83832.html)<br>
+[mkote(rus)](https://www.youtube.com/watch?v=DuOiBPzuDcM)<br>
 
