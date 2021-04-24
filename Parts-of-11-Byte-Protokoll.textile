@@ -1,4 +1,4 @@
-|Test 24.04.2021||||||||||||||
+|Analyse Test 24.04.2021||||||||||||||
 |||||||||||||||
 |Func   |RANGE	|SCREEN	|Byte01	|Byte02	|Byte03	|Byte04	|Byte05	|Byte06	|Byte07	|Byte08	|Byte09	|Byte10	|Byte11 |
 |RANGE	|DC V	|0000	|90	|165	|3	|228	|235	|235	|235	|11	|0	|80	|0      |
