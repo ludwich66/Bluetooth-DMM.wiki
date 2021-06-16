@@ -82,8 +82,12 @@
 THX 2  Andrzej for the Encoding Sample (PERL):
 "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_1.png(DMM_1_Display)!
+
 Description (with AN9002):
-The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 Byte). 
+The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 Byte).
+The binary Byteorder must be changed to Big Endian (LSB -> MSB), after the flip is it simpler to decode.
+
 The binary information represents individual display elements.
 
 <pre><code>gatttool -b FC:58:FA:70:28:12 --char-read --listen -a 9       
@@ -101,6 +105,13 @@ MSB xAB
 flip to Big Endian 
 >01234567>
 11010101
+
+
+|1|1|1|1|1|1|1|1|2|2|2|2|2|2|2|2|3|3|3|3|3|3|3|3|4|4|4|4|4|4|4|4|5|5|5|5|5|5|5|5|6|6|6|6|6|6|6|6|7|7|7|7|7|7|7|7|8|8|8|8|8|8|8|8|9|9|9|9|9|9|9|9|10|10|10|10|10|10|10|10|11|11|11|11|11|11|11|11|
+|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7||0|1|2|3|4|5|6|7|
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
+
 
        
 
