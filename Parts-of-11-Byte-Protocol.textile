@@ -1,3 +1,5 @@
+on doing 16-06-2021
+
 THX 2  Andrzej for the Encoding Sample (PERL):
 "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
@@ -40,11 +42,9 @@ Build the 88 Bit Datastream:
 Segment 
 <pre><code>aaa
 b c
-ddd</code></pre> 
-<pre><code>b c</code></pre>
-<pre><code>ddd</code></pre>
-<pre><code>e f</code></pre>
-<pre><code>ggg</code></pre>
+ddd
+e f
+ggg</code></pre> 
 
 
 |Analyse Test 24.04.2021|||||||||||||||
