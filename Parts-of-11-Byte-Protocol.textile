@@ -40,7 +40,7 @@ Build the 88 Bit Datastream:
 |Display Element|p|p|p|p|p|p|p|p|r|r|r|r|r|r|r|r|e|e|e|e|e|e|e|e|||||D1|D1e|D1b|D1a|D1g|D1f|D1d|D1c|D2|D2e|D2b|D2a|D2g|D2f|D2d|D2c|D3|D3e|D3b|D3a|D3g|D3f|D3d|D3c|D4|D4e|D4b|D4a|D4g|D4f|D4d|D4c|x|x|x|x|x|x|x|x|x|x|x|x|y|y|y|y|y|y|y|y|z|z|z|z|z|z|z|z|
 
 Segmentorder Digit 
-(Dyx  y=1-4 x a-g)
+(Dyx D=Digit y=1-4 x=a-g)
 <pre><code>aaa
 b c
 ddd
