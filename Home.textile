@@ -42,7 +42,7 @@ PCB:<br>
 [BT-Module-Scematic](https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic)<br>
 
 *6. BT Protocol Analyse*
-"BT Protokoll":https://github.com/ludwich66/Bluetooth-DMM/wiki/Parts-of-11-Byte-Protocol
+"BT Protokoll":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-11-Byte-Data-Protocol
 "BT Analyses":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses
 "BT Module F-9788 V2.0 FCCID UserManual":https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443
 
