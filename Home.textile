@@ -10,11 +10,12 @@
 e-Bull (Apple iOS) <br>
 
 Bluetooth DMM (Android)<br>
-[apkpure (Android)](https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions)
+"apkpure (Android)":https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions
 * 1.0.11
 * 1.0.13 (22/12/2020) (Chinese/English)
 
 [Login / Visitor](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)<br>
+!Login / Visitor(https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png)!
 [Management](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png)<br>
 > [Meassure](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png)<br>
 > [Customize](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png)<br>
@@ -22,12 +23,12 @@ Bluetooth DMM (Android)<br>
 > Remote Assistance
 
 *3. Technical Data*
-[Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))
-[Technical-Data-Small-Multimeter (2)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2))
-[Technical-Data-Clamp-Multimeter (3)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3)) in Progress
+"Technical-Data-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1)
+"Technical-Data-Small-Multimeter (2)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)
+"Technical-Data-Clamp-Multimeter (3)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3)
 
 *4. Partlist Multimeter*
-[Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)<br>
+"Parts of Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)
 
 *5. Pictures*
 Cover:<br>
