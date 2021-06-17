@@ -16,12 +16,12 @@ Bluetooth DMM (Android)
 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/image.png(Scancode)!
 
-"Login / Visitor":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png
-"Management":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png
-"Meassure":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png
-"Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
-"Settings":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png
-> Remote Assistance
+"Screenshot: Login / Visitor":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png
+"Screenshot: Management":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png
+"Screenshot: Meassure":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png
+"Screenshot: Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
+"Screenshot: Settings":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png
+
 
 *3. Technical Data*
 "Technical-Data-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1)
