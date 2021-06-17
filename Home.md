@@ -24,7 +24,7 @@ Bluetooth DMM (Android)<br>
 ## 2. Technical Data<br>
 [Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))<br>
 [Technical-Data-Small-Multimeter (2)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2))<br>
-in Progress [Technical-Data-Clamp-Multimeter (3)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3))<br>
+[Technical-Data-Clamp-Multimeter (3)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3)) in Progress <br>
 
 ## 3. Partlist Multimeter<br>
 [Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)<br>
