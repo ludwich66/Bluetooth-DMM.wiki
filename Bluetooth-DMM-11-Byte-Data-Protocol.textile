@@ -44,8 +44,9 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 Dpa = DecimalPoint
 BUZ = Buzzer
 ∆ = Delta / Rel
-
+0-23 Präambel to Syncronize?
 to do set:
+24 "?"
 81 "?", 
 84 "?", 
 85 "?", 
