@@ -21,15 +21,15 @@ Bluetooth DMM (Android)<br>
 > [Settings](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png)<br>
 > Remote Assistance
 
-*2. Technical Data*
+*3. Technical Data*
 [Technical-Data-Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1))
 [Technical-Data-Small-Multimeter (2)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2))
 [Technical-Data-Clamp-Multimeter (3)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3)) in Progress
 
-*3. Partlist Multimeter*
+*4. Partlist Multimeter*
 [Parts Multimeter (1)](https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)<br>
 
-*4. Pictures*
+*5. Pictures*
 Cover:<br>
 [Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
 PCB:<br>
@@ -41,18 +41,18 @@ PCB:<br>
 [Beken BK3432 BT Chip](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg)<br>
 [BT-Module-Scematic](https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic)<br>
 
-*5. BT Protocol Analyse*
+*6. BT Protocol Analyse*
 [BT Protokoll Analyses in Progress](https://github.com/ludwich66/Bluetooth-DMM/wiki/Parts-of-11-Byte-Protocol)<br>
 [BT Analyses](https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses)<br>
 [BT Module F-9788 V2.0 FCCID UserManual](https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443)<br>
 
-*6. File Export*
-[File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)<br>
+*7. File Export*
+[File Export](https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export)
 
-*7. Sources YouTube / Web*
-"Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!":(https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s)
-[Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!](https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s)<br>
-[mysku.me-Blog 1(rus)](https://mysku.me/blog/aliexpress/82493.html)<br>
-[mysku.me-Blog 2(rus)](https://mysku.ru/blog/china-stores/83832.html)<br>
-[mkote(rus)](https://www.youtube.com/watch?v=DuOiBPzuDcM)<br>
+*8. Sources YouTube / Web*
+"Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!":https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s
+"[Daren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!":https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s
+"mysku.me-Blog 1(rus)":https://mysku.me/blog/aliexpress/82493.html
+"mysku.me-Blog 2(rus)":https://mysku.ru/blog/china-stores/83832.html
+"mkote(rus)":https://www.youtube.com/watch?v=DuOiBPzuDcM
 
