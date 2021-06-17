@@ -9,13 +9,12 @@
 *2. Delivered Software Versions*
 e-Bull (Apple iOS) <br>
 
-Bluetooth DMM (Android)<br>
+Bluetooth DMM (Android)
 "apkpure (Android)":https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions
 * 1.0.11
 * 1.0.13 (22/12/2020) (Chinese/English)
 
 "Login / Visitor":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png
-
 "Management":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png
 "Meassure":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png
 "Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
@@ -28,19 +27,19 @@ Bluetooth DMM (Android)<br>
 "Technical-Data-Clamp-Multimeter (3)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(3)
 
 *4. Partlist Multimeter*
-"Parts of Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter)
+"Parts of Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter
 
 *5. Pictures*
-Cover:<br>
-[Front_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg)<br>
-PCB:<br>
-[PCB_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg)<br>
-[PCB_Akku](https://github.com/ludwich66/Bluetooth-DMM/blob/main/akku.jpg)<br>
-[Blob_BT-Modul ZT-300AB](https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg)<br>
-[BT_Modul_open_1](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_1.jpg)<br>
-[BT_Modul_open_2](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_2.jpg)<br>
-[Beken BK3432 BT Chip](https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg)<br>
-[BT-Module-Scematic](https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic)<br>
+Cover:
+"Front_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg
+PCB:
+"PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
+"PCB_Akku":https://github.com/ludwich66/Bluetooth-DMM/blob/main/akku.jpg
+"Blob_BT-Modul ZT-300AB":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_133348296.jpg
+"BT_Modul_open_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_1.jpg
+"BT_Modul_open_2":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_2.jpg
+"Beken BK3432 BT Chip":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg
+"BT-Module-Scematic":https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic
 
 *6. BT Protocol Analyse*
 "BT Protokoll":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-11-Byte-Data-Protocol
