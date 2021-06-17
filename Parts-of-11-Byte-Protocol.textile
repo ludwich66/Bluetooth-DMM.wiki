@@ -3,7 +3,7 @@ on doing 16-06-2021
 *First Decoder made from user "anszom"*
 THX 2  Andrzej for the Encoding Sample in PERL: "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
-*Description (with AN9002-Display = Multimeter (1)):*
+*Description (Typ = Multimeter (1)):*
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
 The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 bytes used(?)).
@@ -42,7 +42,7 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 
 < scroll >
 
-to do set:11010101
+to do set:
 xx "Delta"
 xx Diode
 60 "HOLD",	
