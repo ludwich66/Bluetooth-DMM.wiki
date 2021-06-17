@@ -14,6 +14,8 @@ Bluetooth DMM (Android)
 * 1.0.11
 * 1.0.13 (22/12/2020) (Chinese/English)
 
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/image.png(Scancode)!
+
 "Login / Visitor":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Login-Visitor.png
 "Management":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Mangagement.png
 "Meassure":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Meassure.png
@@ -39,7 +41,6 @@ PCB:
 "BT_Modul_open_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_1.jpg
 "BT_Modul_open_2":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BT_Modul_open_2.jpg
 "Beken BK3432 BT Chip":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg
-"BT-Module-Scematic":https://github.com/ludwich66/Bluetooth-DMM/wiki/BT-Module-Scematic
 
 *6. BT Protocol Analyse*
 "BT Protokoll":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-11-Byte-Data-Protocol
