@@ -32,7 +32,7 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 
 4. Build the 88 Bit Datastream:
 
-< scroll >
+<-- scroll -->
 
 ***
 
@@ -42,9 +42,7 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 |Example Value|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
 |Display Element|p|p|p|p|p|p|p|p|r|r|r|r|r|r|r|r|e|e|e|e|e|e|e|e|?|∆|BT?|BUZ|Minus|D1e|D1b|D1a|D1g|D1f|D1d|D1c|DP2|D2e|D2b|D2a|D2g|D2f|D2d|D2c|DP3|D3e|D3b|D3a|D3g|D3f|D3d|D3c|DP4|D4e|D4b|D4a|D4g|D4f|D4d|D4c|Hold|°F|°C|Diode|Max|Min|%|AC|F|µ(F)|m(F)|n(F)|Hz|Ω|k(Ω)|M(Ω)|V|m(V)|DC|A|Auto|?|µ(A)|m(A)|z|z|z|z|
 
-***
 
-< scroll >
 
 DPx = DecimalPoint(2,3,4)
 BUZ = Buzzer
@@ -69,7 +67,8 @@ ggg</code></pre>
 
 
 
-
+***
+***
 
 |Old Analyse Test on Multimeter 24.04.2021|||||||||||||||
 ||||||||||||||||
