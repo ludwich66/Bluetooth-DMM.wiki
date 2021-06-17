@@ -1,37 +1,36 @@
 on doing 16-06-2021
 
-THX 2  Andrzej for the Encoding Sample (PERL):
-"Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
+First Decoder made from user "anszom"
+THX 2  Andrzej for the Encoding Sample in PERL: "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
 Description (with AN9002-Display = Multimeter (1)):
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_1.png(DMM_1_Display)!
 
 The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 bytes used(?)).
 The binary byteorder must be changed to Big Endian (LSB -> MSB), after the flip it is simpler to decode.
-
 The binary information represents individual display elements.
 
-USE YOUR BT MAC: FC:58:FA:xx:yy:zz
+1. Gatttool to read the payload from the Bluetooth-Multimeter
+
+Replace FC:58:FA:xx:yy:zz with your BT-MAC
 
 <pre><code>gatttool -b FC:58:FA:xx:yy:zz --char-read --listen -a 9       
 Characteristic value/descriptor: 
 Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pre>
 
+2. Generate the Payload with ab Bytewyse XOR operation
+
 |Example 11 Byte from Bluetooth-DMM|hex|1b|84|70|b1|49|6a|9f|3c|66|aa|3b||||||||||
 |key for xor Operation|hex|41|21|73|55|a2|c1|32|71|66|aa|3b|d0|e2|a8|33|14|20|21|aa|bb|
 |Result to Decode|hex|5a|a5|03|e4|eb|ab|ad|4d|00|00|00||||||||||
 
-Flip Byteorder to Big Endian:
+3. Flip Byteorder to Big Endian:
 
-MSB (xAB)
-<76543210<
-10101011
+|MSB (xAB)|flip to|
+|<76543210<|>01234567>|
+|10101011|11010101|
 
-flip to
->01234567>
-11010101
-
-Build the 88 Bit Datastream:
+4. Build the 88 Bit Datastream:
 
 |Byte|1|1|1|1|1|1|1|1|2|2|2|2|2|2|2|2|3|3|3|3|3|3|3|3|4|4|4|4|4|4|4|4|5|5|5|5|5|5|5|5|6|6|6|6|6|6|6|6|7|7|7|7|7|7|7|7|8|8|8|8|8|8|8|8|9|9|9|9|9|9|9|9|10|10|10|10|10|10|10|10|11|11|11|11|11|11|11|11|
 |Bits|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|
@@ -39,6 +38,7 @@ Build the 88 Bit Datastream:
 |Example Value|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
 |Display Element|p|p|p|p|p|p|p|p|r|r|r|r|r|r|r|r|e|e|e|e|e|e|e|e|||||D1|D1e|D1b|D1a|D1g|D1f|D1d|D1c|D2|D2e|D2b|D2a|D2g|D2f|D2d|D2c|D3|D3e|D3b|D3a|D3g|D3f|D3d|D3c|D4|D4e|D4b|D4a|D4g|D4f|D4d|D4c|x|x|x|x|x|x|x|x|x|x|x|x|y|y|y|y|y|y|y|y|z|z|z|z|z|z|z|z|
 
+to do set:11010101
 xx "Delta"
 xx Diode
 60 "HOLD",	
@@ -79,7 +79,11 @@ e f
 ggg</code></pre> 
 
 
-|Analyse Test 24.04.2021|||||||||||||||
+
+
+
+
+|Old Analyse Test on Multimeter 24.04.2021|||||||||||||||
 ||||||||||||||||
 |SWITCH|SELECT|Funk|DISP|B1|B2|B3|B4|B5|B6|B7|B8|B9|B10|B11|
 |V|DC||0000|90|165|3|228|235|235|235|11|0|80|0|
