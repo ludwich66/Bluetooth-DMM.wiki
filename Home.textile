@@ -35,9 +35,9 @@ Bluetooth DMM (Android)
 Cover:
 "Front_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg
 Display Multimeter Typ (1): 
-
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display Typ (1))!
 Display Multimeter Typ (2):
-
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(Display Typ (2))!
 
 PCB:
 "PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
