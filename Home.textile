@@ -34,6 +34,11 @@ Bluetooth DMM (Android)
 *5. Pictures*
 Cover:
 "Front_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg
+Display Multimeter Typ (1): 
+
+Display Multimeter Typ (2):
+
+
 PCB:
 "PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
 "PCB_Akku":https://github.com/ludwich66/Bluetooth-DMM/blob/main/akku.jpg
