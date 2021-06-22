@@ -1,4 +1,10 @@
-Help needet!!
+A: Modifications to analyze the BT-Send-Data Protocol
+
+![modified pcb](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Modified_PCB.jpg)
+![modified case innerside](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Modified_Backsid_innerpart.jpg)
+![modified case innerside](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Modified_Backside_outerpart.jpg)
+
+B: Analize BT receive Data (GATT)
 
 1. HCITOOL<br>
 sudo hcitool lescan<br>
