@@ -50,7 +50,7 @@ PCB:
 "Beken BK3432 BT Chip":https://github.com/ludwich66/Bluetooth-DMM/blob/main/BK3432_Pinout.jpg
 
 *6. BT / BTLE Protocol Analyse*
-"BT Protokoll viable / 95% OK":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-11-Byte-Data-Protocol
+"BT Protokoll viable / 95% OK":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-(10)-or-(11)-Byte-Data-Protocol
 "BT Analyses":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses
 "BT Module F-9788 V2.0 FCCID UserManual":https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443
 
