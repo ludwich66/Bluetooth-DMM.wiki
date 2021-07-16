@@ -70,7 +70,7 @@ ggg</code></pre>
 ***
 ***
 
-|Old Analyse Test on Multimeter 24.04.2021|||||||||||||||
+|Old Analyse Test on Multimeter BSIDE ZT-300AB 24.04.2021|||||||||||||||
 ||||||||||||||||
 |SWITCH|SELECT|Funk|DISP|B1|B2|B3|B4|B5|B6|B7|B8|B9|B10|B11|
 |V|DC||0000|90|165|3|228|235|235|235|11|0|80|0|
