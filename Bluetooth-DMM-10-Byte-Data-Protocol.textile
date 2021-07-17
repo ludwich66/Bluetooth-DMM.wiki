@@ -42,20 +42,16 @@ Example from Type (1)
 
 5. Result Example "1b 84 71 55 a2 61 bf fe 66 2a"  == 0023 °C
 
-Typ 1=(1) 0 =(2)Small-DMM 
+Typ 1=(1)Multimeter 0=(2)Small-Multimeter 
+
 LED
 IO-Symbol
 High-Voltage Flash
 DPx = DecimalPoint(2,3,4)
 BUZ = Buzzer
-0-23 Präambel to Syncronize?
-to do set:
-24 "?"
-81 "?", 
-84 "?", 
-85 "?", 
-86 "?", 
-87 "?"
+0-15 Präambel to Syncronize
+
+
 
 Segmentorder Digit 
 (Dyx D=Digit y=1-4 x=a-g)
