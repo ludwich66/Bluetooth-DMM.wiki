@@ -1,8 +1,5 @@
 on doing 17-07-2021
 
-*First Decoder made from user "anszom"*
-THX 2  Andrzej for the Encoding Sample in PERL: "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
-
 *Description (Typ = Multimeter (2)):*
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(BT-DMM Display (2))!
 
@@ -21,7 +18,7 @@ Notification handle = 0x0009 value: 1b 84 71 55 a2 61 bf fe 66 2a</code></pre>
 2. Generate the Payload with ab Bytewyse XOR operation
 
 <-- scroll -->
-From Type (1)
+Example from Type (1)
 
 |Example 10 Byte from Bluetooth-DMM|hex|1b|84|70|b1|49|6a|9f|3c|66|aa|3b||||||||||
 |key for xor Operation|hex|41|21|73|55|a2|c1|32|71|66|aa|3b|d0|e2|a8|33|14|20|21|aa|bb|
