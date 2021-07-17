@@ -20,7 +20,7 @@ Notification handle = 0x0009 value: 1b 84 71 55 a2 61 bf fe 66 2a</code></pre>
 <-- scroll -->
 Example from Type (1)
 
-|Example 10 Byte from Bluetooth-DMM|hex|1b|84|70|b1|49|6a|9f|3c|66|aa|3b||||||||||
+|Example 10 Byte from Bluetooth-DMM|hex|1b|84|70|b1|49|6a|9f|3c|66|aa|||||||||||
 |key for xor Operation|hex|41|21|73|55|a2|c1|32|71|66|aa|3b|d0|e2|a8|33|14|20|21|aa|bb|
 |Result to Decode|hex|5a|a5|03|e4|eb|ab|ad|4d|00|00|||||||||||
 
@@ -47,7 +47,6 @@ IO-Symbol
 High-Voltage Flash
 DPx = DecimalPoint(2,3,4)
 BUZ = Buzzer
-∆ = Delta / Rel
 0-23 Präambel to Syncronize?
 to do set:
 24 "?"
@@ -64,9 +63,6 @@ b c
 ddd
 e f
 ggg</code></pre> 
-
-
-
 
 ***
 ***
