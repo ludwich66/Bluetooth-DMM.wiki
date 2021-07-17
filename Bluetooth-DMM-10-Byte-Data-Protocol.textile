@@ -1,0 +1,76 @@
+on doing 17-07-2021
+
+*First Decoder made from user "anszom"*
+THX 2  Andrzej for the Encoding Sample in PERL: "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
+
+*Description (Typ = Multimeter (2)):*
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
+
+The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 bytes used(?)).
+The binary byteorder must be changed to Big Endian (LSB -> MSB), after the flip it is simpler to decode.
+The binary information represents individual display elements.
+
+1. Gatttool to read the payload from the Bluetooth-Multimeter
+
+Replace FC:58:FA:xx:yy:zz with your BT-MAC
+
+<pre><code>gatttool -b FC:58:FA:xx:yy:zz --char-read --listen -a 9       
+Characteristic value/descriptor: 
+Notification handle = 0x0009 value: 1b 84 71 55 a2 61 bf fe 66 2a</code></pre>
+
+2. Generate the Payload with ab Bytewyse XOR operation
+
+<-- scroll -->
+From Type (1)
+
+|Example 10 Byte from Bluetooth-DMM|hex|1b|84|70|b1|49|6a|9f|3c|66|aa|3b||||||||||
+|key for xor Operation|hex|41|21|73|55|a2|c1|32|71|66|aa|3b|d0|e2|a8|33|14|20|21|aa|bb|
+|Result to Decode|hex|5a|a5|03|e4|eb|ab|ad|4d|00|00|||||||||||
+
+3. Flip Byteorder to Big Endian:
+
+|MSB (xAB)|flip to|
+|<76543210<|>01234567>|
+|10101011|11010101|
+
+4. Build the 80 Bit Datastream:
+
+<-- scroll -->
+
+|Byte|1|1|1|1|1|1|1|1|2|2|2|2|2|2|2|2|3|3|3|3|3|3|3|3|4|4|4|4|4|4|4|4|5|5|5|5|5|5|5|5|6|6|6|6|6|6|6|6|7|7|7|7|7|7|7|7|8|8|8|8|8|8|8|8|9|9|9|9|9|9|9|9|10|10|10|10|10|10|10|10|11|11|11|11|11|11|11|11|
+|Bit LSB->MSB |0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|0|1|2|3|4|5|6|7|
+|Bitsnr|00|01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35|36|37|38|39|40|41|42|43|44|45|46|47|48|49|50|51|52|53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79|80|81|82|83|84|85|86|87|
+|Example Value|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
+|Display Element|p|p|p|p|p|p|p|p|r|r|r|r|r|r|r|r|e|e|e|e|e|e|e|e|?|∆|BT?|BUZ|Minus|D1e|D1b|D1a|D1g|D1f|D1d|D1c|DP2|D2e|D2b|D2a|D2g|D2f|D2d|D2c|DP3|D3e|D3b|D3a|D3g|D3f|D3d|D3c|DP4|D4e|D4b|D4a|D4g|D4f|D4d|D4c|Hold|°F|°C|Diode|Max|Min|%|AC|F|µ(F)|m(F)|n(F)|Hz|Ω|k(Ω)|M(Ω)|V|m(V)|DC|A|Auto|?|µ(A)|m(A)|?|?|?|?|
+
+5. Result Example "1b 84 71 55 a2 61 bf fe 66 2a"  == 0023 °C
+
+LED
+IO-Symbol
+High-Voltage Flash
+DPx = DecimalPoint(2,3,4)
+BUZ = Buzzer
+∆ = Delta / Rel
+0-23 Präambel to Syncronize?
+to do set:
+24 "?"
+81 "?", 
+84 "?", 
+85 "?", 
+86 "?", 
+87 "?"
+
+Segmentorder Digit 
+(Dyx D=Digit y=1-4 x=a-g)
+<pre><code>aaa
+b c
+ddd
+e f
+ggg</code></pre> 
+
+
+
+
+***
+***
+
