@@ -44,6 +44,7 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 
 5. Result Example "1b 84 70 b1 49 6a 9f 3c 66 aa 3b"  == 0022 °C
 
+Typ =
 DPx = DecimalPoint(2,3,4)
 BUZ = Buzzer
 ∆ = Delta / Rel
