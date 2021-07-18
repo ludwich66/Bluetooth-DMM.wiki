@@ -46,8 +46,8 @@ Typ 1=(1)Multimeter 0=(2)Small-Multimeter
 *did Clamp-Multimeter Typ(3) use same protocol?*
 
 LED
-IO-Symbol
-High-Voltage Flash
+IO-Symbol ?
+High-Voltage Flash (U > xx VAC, xx VDC) 
 DPx = DecimalPoint(2,3,4)
 BUZ = Buzzer (R<50Ω)
 0-15 Präambel to Syncronize
