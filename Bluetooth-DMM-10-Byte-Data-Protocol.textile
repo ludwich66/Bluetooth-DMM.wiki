@@ -62,5 +62,38 @@ e f
 ggg</code></pre> 
 
 ***
+TESTDATA ANENG V05B 18-07-2021
 ***
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 e8 4f 68 ff 66 a9") # 147.4 kOhm
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 bd 59 ca 98 fc 66 a9") # 0.012 ohm, buzzer , Led
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 5d a2 6b cf fe 66 ab") # _12.8 ohm, buzzer, LED
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 f5 bf 2b dd fa 66 a3") # 2.180 MOhm
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 f5 5f 46 98 fc 44 aa") # 2.674, V, Diode, 
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 5d 52 aa 33 f1 44 aa") # V, Diode, buzzer _.OL_
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 f5 0f cc 28 fb f6 aa") # 221.1 mikroFarad
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 d5 bd 6b df fa 76 ae") # 3.131 milliFarad
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 95 2d 9b 9c fc 77 aa") # 97,42nFarad
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 b5 59 2a d9 fa 66 8a") # 0.000 Hz
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 95 45 3a 79 ff 66 8a") # 50.04 Hz ?
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 95 45 3a 39 fb 66 8a") # 50.01 Hz OK
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 f1 2f 4e ad fe 6c aa") # 233.3 AC ,Blitz, V, true rms
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 f1 2f 4e cd fa 6c aa") # 233.0 AC ,Blitz, V, true rms
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 15 5c 6a 9f fc 60 aa") # 4.022 DC V
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 05 5c 6a bf fe 60 aa") # Minus -4.023 DC V
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 38 0e d5 fe 60 aa") # 1.358V DC
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 45 38 0e f5 fe 60 aa") # Minus -1.359 DC
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 df fe 66 2a") # 28 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 bf fb 66 2a") # 27 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 df f6 66 2a") # 26 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 ff f6 66 2a") # 25 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 7f ff 66 2a") # 24 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 bf fe 66 2a") # 23 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 61 9f fc 66 2a") # 22 °C
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 41 d8 f6 66 ea") # 76 °F
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 41 78 ff 66 ea") # 74? °F
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a2 41 b8 fe 66 ea")  #73 °F
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 48 2a c9 fe 22 ae") # 100.8 mA DC
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 48 6e cf fa 22 ae") # 182.0 mA DC
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 58 0a d5 fe 22 aa")# 1.058 A DC
+#input = gatttool_parser("Notification handle = 0x0009 value: 1b 84 71 55 a8 1b dd fe 6c aa")# 11.98 truerms V AC
 
