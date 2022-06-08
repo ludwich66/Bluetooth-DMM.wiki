@@ -22,7 +22,7 @@ Bluetooth DMM (Android)
 "Screenshot: Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
 "Screenshot: Settings":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png
 
-*2a. Python Software from Shiro-Nek0 (only decoder 06/2022)*
+*2a. Python Software from Shiro-Nek0 (decoder only 06/2022)*
 "Bluetooth-DMM.py (only decoder 06/2022)":https://github.com/Shiro-Nek0/Bluetooth-DMM.py
 
 *3. Technical Data*
