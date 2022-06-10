@@ -11,11 +11,11 @@ B: Analize BT receive Data (GATT)
 `FC:58:FA:XX:XX:XX Bluetooth DMM<br>`
 
 2. GATTTOOL<br>
-`sudo gatttool -b FC:58:FA:XX:XX:XX -I<br>`
-`[FC:58:FA:XX:XX:XX][LE]> connect<br>`
-`Attempting to connect to FC:58:FA:XX:XX:XX<br>`
-`Connection successful<br>`
-`Notification handle = 0x0009 value: 1b 84 70 b1 8c a2 17 76 66 aa 3b<br>`
+`sudo gatttool -b FC:58:FA:XX:XX:XX -I`<br>
+`[FC:58:FA:XX:XX:XX][LE]> connect`<br>
+`Attempting to connect to FC:58:FA:XX:XX:XX`<br>
+`Connection successful`<br>
+`Notification handle = 0x0009 value: 1b 84 70 b1 8c a2 17 76 66 aa 3b`<br>
 
 3. GATTTOOL primary<br>
 `[FC:58:FA:XX:XX:XX][LE]> primary<br>`
