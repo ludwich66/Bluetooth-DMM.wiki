@@ -59,6 +59,7 @@ PCB:
 *6. BT / BTLE Protocol Analyse*
 "Multimeter (1) 11 Byte Protocol viable / 95% OK":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-11-Byte-Data-Protocol
 "Small-Multimeter (2) 10 Byte Protocol on doing":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth-DMM-10-Byte-Data-Protocol
+"Clamp-Meter" (3) "no multimeter available - need Hacker ;-)" 
 
 "BT Analyses":https://github.com/ludwich66/Bluetooth-DMM/wiki/Bluetooth---Analyses
 "BT Module F-9788 V2.0 FCCID UserManual":https://fccid.io/2AR7VF-9788/Users-Manual/15-F-9788-UserMan-r1-4697443
