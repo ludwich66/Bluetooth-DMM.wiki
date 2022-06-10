@@ -7,7 +7,7 @@
 |3. Clamp-Multimeter (3): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ||
 
 *2. Delivered Software Versions*
-e-Bull (Apple iOS) <br>
+* e-Bull (Apple iOS) <br>
 
 Bluetooth DMM (Android)
 "apkpure (Android)":https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions
