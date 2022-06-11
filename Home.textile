@@ -22,7 +22,9 @@ Bluetooth DMM (Android)
 "Screenshot: Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
 "Screenshot: Settings":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png
 
-*2a. FirstDecoder from *
+*2a. First Perl Decoder made from user “anszom”*
+THX 2 Andrzej for the Encoding Sample in <br>
+"Perlcode":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
 Under development:
 *2b. Python Decoder from Shiro-Nek0 (decoder only 06/2022)*
