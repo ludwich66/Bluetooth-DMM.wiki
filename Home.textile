@@ -22,13 +22,18 @@ Bluetooth DMM (Android)
 "Screenshot: Customize":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Customize.png
 "Screenshot: Settings":https://github.com/ludwich66/Bluetooth-DMM/blob/main/Screenshot_720_20201221-Setting.png
 
+*2a. FirstDecoder from *
+
 Under development:
-*2a. Python Decoder from Shiro-Nek0 (decoder only 06/2022)*
+*2b. Python Decoder from Shiro-Nek0 (decoder only 06/2022)*
 "Bluetooth-DMM.py (only decoder 06/2022)":https://github.com/Shiro-Nek0/Bluetooth-DMM.py
 
 Under development:
-*2b. BLE_DMM_Client Software Python from Chengbo Zhao*
+*2c. BLE_DMM_Client Software Python from Chengbo Zhao*
 "BLE_DMM_Client":https://github.com/840922704/BLE_DMM_Client
+
+*2d. Bluetooth-DMM-For-Windows from webspiderteam*
+"Bluetooth-DMM-For-Windows":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows
 
 *3. Technical Data*
 "Technical-Data-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1)
