@@ -3,6 +3,10 @@ on doing 18-07-2021
 *Description (Typ = Multimeter (2)):*
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(BT-DMM Display (2))!
 
+*Description (Typ = Multimeter (3)):*
+<img width="720" alt="image" src="https://user-images.githubusercontent.com/12202733/173253257-4bbb7365-b42e-4ea6-9ff7-1ea06ffea8c5.png">
+
+
 The 10 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 bytes used(?)).
 The binary byteorder must be changed to Big Endian (LSB -> MSB), after the flip it is simpler to decode.
 The binary information represents individual display elements.
