@@ -47,7 +47,6 @@ Example from Type (1)
 5. Result Example "1b 84 71 55 a2 61 bf fe 66 2a"  == 0023 °C
 
 Typ 11=(1)Multimeter/11Byte 10=(2)Small-Multimeter/10Byte 01=(3)Clamp-Multimeter/10Byte
-*did Clamp-Multimeter Typ(3) use same protocol?*
 
 LED
 IO-Symbol ?
