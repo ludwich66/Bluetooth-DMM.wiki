@@ -55,6 +55,9 @@ Display Multimeter Typ (1):
 Display Multimeter Typ (2):
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(Display Typ (2))!
 
+Display Multimeter Typ (3)):
+<img width="720" alt="image" src="https://user-images.githubusercontent.com/12202733/173253257-4bbb7365-b42e-4ea6-9ff7-1ea06ffea8c5.png">
+
 PCB:
 "PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
 "PCB_Akku":https://github.com/ludwich66/Bluetooth-DMM/blob/main/akku.jpg
