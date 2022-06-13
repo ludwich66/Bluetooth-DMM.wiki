@@ -44,7 +44,7 @@ Example from Type (1)
 |Example Value Flip|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
 |Display Element|p|p|p|p|p|p|p|p|r|r|r|r|r|r|r|r|Typ|Typ|e|e|e|e|e|e|?|HOLD|Flash|BUZ|Minus|D1e|D1b|D1a|D1g|D1f|D1d|D1c|DP2|D2e|D2b|D2a|D2g|D2f|D2d|D2c|DP3|D3e|D3b|D3a|D3g|D3f|D3d|D3c|DP4|D4e|D4b|D4a|D4g|D4f|D4d|D4c|||||nano|V|DC|AC|F|Diode|A|µ(F)|Ω|kilo|milli|M(Ω)||Hz|°F|°C|
 
-5. Result Example "1b 84 71 55 a2 61 bf fe 66 2a"  == 0023 °C
+5. Result Example "1b 84 70 b1 49 6a 9f 3c 66 aa"  == ????0023 °C
 
 Typ 11=(1)Multimeter/11Byte 10=(2)Small-Multimeter/10Byte 01=(3)Clamp-Multimeter/10Byte
 
