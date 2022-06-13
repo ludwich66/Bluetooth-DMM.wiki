@@ -1,8 +1,12 @@
-*Description (Typ = Multimeter (1)(2)(3):*
+*Description :*
+
+* Big-Multimeter = Typ 10
+* Small-Multimeter = Typ 11
+* Clamp-Multimeter= Typ 01
+
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
-The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation (only the first 11 bytes used(?)).
-The binary byteorder must be changed to Big Endian (LSB -> MSB), after the flip it is simpler to decode.
+The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation.
 The binary information represents individual display elements.
 
 1. Gatttool to read the payload from the Bluetooth-Multimeter
@@ -34,8 +38,9 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 
 |Example Value|0|1|0|1|1|0|1|0|1|0|1|0|0|1|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|1|1|1|1|1|0|1|0|1|1|1|1|1|0|1|0|1|0|1|1|0|1|1|0|1|0|1|1|0|1|1|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|
 
+
 NEW UNWRAPPED
-1: INPUT BYTE
+1: Input Byte
 2: XOR decrypt
 3: Bitwyse Segment Order
 
