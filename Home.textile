@@ -32,10 +32,11 @@ Under development:
 
 *2c. BLE_DMM_Client Software Python from Chengbo Zhao*
 "BLE_DMM_Client":https://github.com/840922704/BLE_DMM_Client
-14-06-2022 V2.0 
+"14-06-2022 V2.0":https://github.com/840922704/BLE_DMM_Client/releases/tag/V2.0
 
 *2d. Bluetooth-DMM-For-Windows from webspiderteam*
 "Bluetooth-DMM-For-Windows":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows
+"15-06-2022 V1.05":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases/tag/WPFRelease1.05
 
 *3. Technical Data*
 "Technical-Data-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(1)
