@@ -30,9 +30,9 @@ Under development:
 *2b. Python Decoder from Shiro-Nek0 (decoder only 06/2022)*
 "Bluetooth-DMM.py (only decoder 06/2022)":https://github.com/Shiro-Nek0/Bluetooth-DMM.py
 
-Under development:
 *2c. BLE_DMM_Client Software Python from Chengbo Zhao*
 "BLE_DMM_Client":https://github.com/840922704/BLE_DMM_Client
+14-06-2022 V2.0 
 
 *2d. Bluetooth-DMM-For-Windows from webspiderteam*
 "Bluetooth-DMM-For-Windows":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows
