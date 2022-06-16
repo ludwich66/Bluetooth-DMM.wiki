@@ -2,9 +2,10 @@
 
 *1. Analyse the Bluetooth DMM Multimeter Zotek Family*
 
-|1. Multimeter (1): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|
-|2. Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B||
+|1. Multimeter (1): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900||
+|2. Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B|||
 |3. Clamp-Multimeter (3): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ||
+|4. Clamp-Multimeter (4): |Aneng AN999S|BSIDE ZT-5566|ZOYImet ZT-5566|Richmeters AN888S|Kimono AN888S|
 
 *2. Delivered Software Versions*
 e-Bull (Apple iOS) <br>
@@ -84,4 +85,5 @@ PCB:
 "mysku.me-Blog 1 rus":https://mysku.me/blog/aliexpress/82493.html
 "mysku.me-Blog 2 rus":https://mysku.ru/blog/china-stores/83832.html
 "mkote rus":https://www.youtube.com/watch?v=DuOiBPzuDcM
+"Aneng AN999S - Eletrônica e Tecnologia":https://www.youtube.com/watch?v=Wf3G5CQbaTQ
 
