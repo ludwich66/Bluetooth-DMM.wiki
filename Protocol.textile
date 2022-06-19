@@ -3,11 +3,12 @@
 
 * Big-Multimeter = Typ 10
 * Small-Multimeter = Typ 11
-* Clamp-Multimeter= Typ 01
+* Clamp-Multimeter = Typ 01
+* Desk-Multimeter = Typ 00?
 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
-The 11 bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation.
+The xx bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation.
 The binary information represents individual display elements.
 
 1. Gatttool to read the payload from the Bluetooth-Multimeter
@@ -26,7 +27,7 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 |Result to Decode|hex|5a|a5|03|e4|eb|ab|ad|4d|00|00|00||||||||||
 
 
-4. Build the Bit Datastream (1) 11 Byte // (2)(3) 10 Byte:
+4. Build the Bit Datastream (1) 11 Byte // (2)(3) 10 Byte // (4) 17 Byte:
 
 <-- scroll -->
 
@@ -51,3 +52,5 @@ NEW UNWRAPPED
 | 11byte (Type ID 10)| | | | | | | | | | | | | | | | | | | | | | |Typ|Typ| |Rel∆||Buzz|-|d1e|d1b|d1a|d1g|d1f|d1d|d1c|.|d2|d2|d2|d2|d2|d2|d2|.|d3|d3|d3|d3|d3|d3|d3|.|d4|d4|d4|d4|d4|d4|d4|H|°F|°C|0|max|min|%|AC|F|m(F)|u(F)|n(F)|Hz|Ω|k|M|V|m(V)|DC|A|auto| |u(A)|m(A)| | | | |
 | 10 byte (Type ID 01)| | | | | | | | | | | | | | | | | | | | | | |Typ |Typ | |Hold|High volt | Buzz| -|d1e|d1b|d1a|d1g|d1f|d1d|d1c|.|d2|d2|d2|d2|d2|d2|d2|.|d3|d3|d3|d3|d3|d3|d3|.|d4|d4|d4|d4|d4|d4|d4|n|V|DC|AC|F|Diode |A|u|Ω|k|m|M| |Hz|°F|°C|INRUSH| |Peek|??|||||||||
 | 10byte (Type ID 11)| | | | | | | | | | | | | | | | | | | | | | |Typ |Typ| |Hold?|High volt | Buzz| -|d1e|d1b|d1a|d1g|d1f|d1d|d1c|.|d2|d2|d2|d2|d2|d2|d2|.|d3|d3|d3|d3|d3|d3|d3|.|d4|d4|d4|d4|d4|d4|d4|Hold?| |||n|V|DC|AC|F|Diode|A|u|Ω|k|m|M|%?|Hz|°F|°C|||||||||
+| 17byte (Type ID 00?)| | | | | | | | | | | | | | | | | | | | | | |Typ |Typ| |Hold?|High volt | Buzz| -|d1e|d1b|d1a|d1g|d1f|d1d|d1c|.|d2|d2|d2|d2|d2|d2|d2|.|d3|d3|d3|d3|d3|d3|d3|.|d4|d4|d4|d4|d4|d4|d4|Hold?| |||n|V|DC|AC|F|Diode|A|u|Ω|k|m|M|%?|Hz|°F|°C|||||||||
+
