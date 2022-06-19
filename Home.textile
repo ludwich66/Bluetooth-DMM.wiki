@@ -88,4 +88,5 @@ PCB:
 "mysku.me-Blog 2 rus":https://mysku.ru/blog/china-stores/83832.html
 "mkote rus":https://www.youtube.com/watch?v=DuOiBPzuDcM
 "Aneng AN999S - Eletrônica e Tecnologia":https://www.youtube.com/watch?v=Wf3G5CQbaTQ
+"Disassembly 5566S":https://baike.baidu.com/tashuo/browse/content?id=e3ce132513ee54e731416f90
 
