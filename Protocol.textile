@@ -1,10 +1,10 @@
 !!Under Construction!!
 *Description :*
 
-* Big-Multimeter = Typ 10
-* Small-Multimeter = Typ 11
-* Clamp-Multimeter = Typ 01
-* Desk-Multimeter = Typ 00?
+* Big-Multimeter = Typ 0010
+* Small-Multimeter = Typ 0011
+* Clamp-Multimeter = Typ 0001
+* Desk-Multimeter = Typ 0100
 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
