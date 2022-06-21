@@ -6,7 +6,8 @@
 * Big-Multimeter   = Typ 0011
 * Desk-Multimeter  = Typ 0100
 
-Any type of the display segmnet are representet in the Bitstream 
+Any type of the display segmnet are representet in the Bitstream
+Example: BT-DMM Typ (3), ANENG 9002 etc.
 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
