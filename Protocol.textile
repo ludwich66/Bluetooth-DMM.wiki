@@ -1,10 +1,10 @@
 !!Under Construction!!
 *Description :*
 
-* Big-Multimeter = Typ 0011
-* Small-Multimeter = Typ 0010
 * Clamp-Multimeter = Typ 0001
-* Desk-Multimeter = Typ 0100
+* Small-Multimeter = Typ 0010
+* Big-Multimeter   = Typ 0011
+* Desk-Multimeter  = Typ 0100
 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
 
@@ -38,9 +38,8 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 <-- scroll -->
 
 | Bit - ID   |00-07|08-15|16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31|32|33|34|35|36|37|38|39|40|41|42|43|44|45|46|47|48|49|50|51|52|53|54|55|56|57|58|59|60|61|62|63|64|65|66|67|68|69|70|71|72|73|74|75|76|77|78|79|80|81|82|83|84|85|86|87|88|89|90|91|92|93|94|95|96|97|98|99|100|101|102|103|104|105|106|107|108|109|110|111|112|113|114|115|116|117|118|119|120|121|122|123|124|125|126|127|128|129|130|131|132|133|134|135|136|137|138|139|
-|Clamp-DMM 10byte (Type ID 0001)|dec27|dec132 | | | | | | |Typ0|Typ0|Typ0|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-|Mini-DMM 10byte (Type ID 0010)|dec27|dec132 | | | | | | |Typ0|Typ0|Typ1|Typ0|1a|1b|1e|-|Buzz| |Rel| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p2|2c|2d|2f|2g|4a|4b|4e|p3|3c|3d|3f|3g| |C|F|Hold|4c|4d|4f|4g|nF|uF|mF|F|AC|%|min|max|A|DC|mV|V|M|k|Ω|Hz| | | | |mA|uA| |Auto| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-|Big-Meter 11byte (Type ID 0011)|dec27|dec132| | | | | | |Typ0|Typ0|Typ1|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-
-|Desk-DMM 17byte (Type ID 0100)|dec27|dec132 | | | | | | |Typ0|Typ1|Typ0|Typ0| | | | | | | | | |Diode|Buzz|Rel| |Auto| ||u?| | |V|Hold|Peek|Max|Min| | | | | | | | |5a|5b|5e|p4|5c|5d|5f|5g|4a|4b|4e|p3|4c|4d|4f|4g|3a|3b|3e|p2|3c|3d|3f|3g|2a|2b|2e|p1|2c|2d|2f|2g|-| | |:|1c|1d|1f|1g| |AC| |%?| | |DC| | | | | | | | | | | | | | | | | |Hz|Ω|k|M| | | | | | | | |n|m|u?|F| | | |A| | | | | | | | | | | |
+|Clamp-DMM 10byte (Type ID 0001)|0x5a|0xa5 | | | | | | |Typ0|Typ0|Typ0|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+|Mini-DMM 10byte (Type ID 0010)|dec90|dec165 | | | | | | |Typ0|Typ0|Typ1|Typ0|1a|1b|1e|-|Buzz| |Rel| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p2|2c|2d|2f|2g|4a|4b|4e|p3|3c|3d|3f|3g| |C|F|Hold|4c|4d|4f|4g|nF|uF|mF|F|AC|%|min|max|A|DC|mV|V|M|k|Ω|Hz| | | | |mA|uA| |Auto| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+|Big-DMM 11byte (Type ID 0011)|bin01011010|bin10100101| | | | | | |Typ0|Typ0|Typ1|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+|Desk-DMM 17byte (Type ID 0100)|0x5a|0xa5 | | | | | | |Typ0|Typ1|Typ0|Typ0| | | | | | | | | |Diode|Buzz|Rel| |Auto| ||u?| | |V|Hold|Peek|Max|Min| | | | | | | | |5a|5b|5e|p4|5c|5d|5f|5g|4a|4b|4e|p3|4c|4d|4f|4g|3a|3b|3e|p2|3c|3d|3f|3g|2a|2b|2e|p1|2c|2d|2f|2g|-| | |:|1c|1d|1f|1g| |AC| |%?| | |DC| | | | | | | | | | | | | | | | | |Hz|Ω|k|M| | | | | | | | |n|m|u?|F| | | |A| | | | | | | | | | | |
 
