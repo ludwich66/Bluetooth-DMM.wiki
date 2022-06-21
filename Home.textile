@@ -65,6 +65,9 @@ Display Small-Multimeter Typ (2):
 Display Big-Multimeter Typ (3):
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display Typ (1))!
 
+Display Desk-Multimeter Typ (4):
+https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(4).jpg
+
 
 PCB:
 "PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
