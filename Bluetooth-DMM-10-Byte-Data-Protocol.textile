@@ -1,4 +1,4 @@
-move to  https://github.com/ludwich66/Bluetooth-DMM/wiki/Protocol-all-Variants
+"move to":https://github.com/ludwich66/Bluetooth-DMM/wiki/Protocol-all-Variants
 
 *Description (Typ = Multimeter (2)):*
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(BT-DMM Display (2))!
