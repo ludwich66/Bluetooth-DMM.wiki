@@ -1,5 +1,7 @@
 Display (1)
 
+<img width="243" alt="image" src="https://user-images.githubusercontent.com/12202733/174894091-b84cef40-c562-4f4c-97fa-4d68b036e0b1.png">
+
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display (1))!
 
 | Function     | Range                            | Accuracy   |
