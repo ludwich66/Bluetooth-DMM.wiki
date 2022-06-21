@@ -2,10 +2,10 @@
 
 *1. Analyse the Bluetooth DMM Multimeter Zotek Family*
 
-|1. Multimeter (1): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|
-|2. Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B||
-|3. Clamp-Multimeter (3): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ||
-|4. Clamp-Multimeter (4): <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/174156738-0fe0e595-da55-426b-b31d-7fd7389190ce.png">|Aneng AN999S||ZOYI ZT-5566S||
+| Clamp-Multimeter (1): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ||
+| Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B||
+| Big-Multimeter (3): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|
+| Desk-Multimeter (4): <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/174156738-0fe0e595-da55-426b-b31d-7fd7389190ce.png">|Aneng AN999S||ZOYI ZT-5566S||
 
 
 
@@ -53,7 +53,7 @@ Under development:
 Cover:
 "Front_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg
 
-Display Multimeter Typ (1): 
+Display Clamp-DMM Typ (1): 
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display Typ (1))!
 
 Display Multimeter Typ (2):
@@ -61,6 +61,8 @@ Display Multimeter Typ (2):
 
 Display Multimeter Typ (3)):
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(3)_720.png(Display Typ (3))!
+
+
 
 PCB:
 "PCB_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20210107_145637974_HDR.jpg
