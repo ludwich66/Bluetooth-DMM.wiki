@@ -1,4 +1,5 @@
-on doing 16-06-2021
+
+"moved to":https://github.com/ludwich66/Bluetooth-DMM/wiki/Protocol-all-Variants
 
 *First Decoder made from user "anszom"*
 THX 2  Andrzej for the Encoding Sample in PERL: "Display-Segment-Coding":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
