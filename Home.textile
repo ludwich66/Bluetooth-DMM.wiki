@@ -44,7 +44,8 @@ Under development:
 *3. Technical Data*
 "Technical-Data-Clamp-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(1)
 "Technical-Data-Small-Multimeter (2)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)
-"Technical-Data-Multimeter (3)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(3)
+"Technical-Data-Big-Multimeter (3)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(3)
+"Technical-Data-Desk-Multimeter (4)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(4)
 
 *4. Partlist Multimeter*
 "Parts of Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter
