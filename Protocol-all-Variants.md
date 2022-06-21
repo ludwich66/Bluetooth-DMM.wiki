@@ -7,9 +7,9 @@
 * Desk-Multimeter  = Typ 0100
 
 Any type of the display segment are representet in the Bitstream
-"Screen Example":https://github.com/ludwich66/Bluetooth-DMM/wiki BT-DMM Typ (3), Aneng AN9002 etc.
+[Screen Example](https://github.com/ludwich66/Bluetooth-DMM/wiki) BT-DMM Typ (3), Aneng AN9002 etc.
 
-!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png!
+![](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png)
 
 The xx bytes of the Bluetooth handle 0009 are decrypted byte by byte with an XOR Operation.
 The binary information represents individual display elements.
