@@ -1,6 +1,5 @@
 
-<img width="226" alt="image" src="https://user-images.githubusercontent.com/12202733/174826783-3b519875-c9eb-403e-88ca-4898914c1ae1.png">
-
+![disp5566](https://user-images.githubusercontent.com/12202733/174887400-162df273-54fc-4de4-a3d9-b1fad4f4cc07.jpg)
 
 |Funktion | Palette | Accuracy |
 |-- | -- | --|
