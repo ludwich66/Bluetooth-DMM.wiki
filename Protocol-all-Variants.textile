@@ -43,9 +43,10 @@ Step 3: Bitwyse Payload representation
 |Clamp-DMM 10byte (Type ID 0001)|0x5a|0xa5 | | | | | | |Typ0|Typ0|Typ0|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
 |Mini-DMM 10byte (Type ID 0010)|dec90|dec165 | | | | | | |Typ0|Typ0|Typ1|Typ0|1a|1b|1e|-|Buzz| |Rel| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p2|2c|2d|2f|2g|4a|4b|4e|p3|3c|3d|3f|3g| |C|F|Hold|4c|4d|4f|4g|nF|uF|mF|F|AC|%|min|max|A|DC|mV|V|M|k|Ω|Hz| | | | |mA|uA| |Auto| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
 |Big-DMM 11byte (Type ID 0011)|bin01011010|bin10100101| | | | | | |Typ0|Typ0|Typ1|Typ1|1a|1b|1e|-|Buzz|H.V|Hold| |2a|2b|2e|p1|1c|1d|1f|1g|3a|3b|3e|p0|2c|2d|2f|2g|4a|4b|4e|p1|3c|3d|3f|3g|AC|DC|V|n|4c|4d|4f|4g|M|m|k|Ω|u|A|Diode|F| | | | |°C|°F|Hz| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-|Desk-DMM 17byte (Type ID 0100)|syncro|syncro| | | | | | |Typ0|Typ1|Typ0|Typ0| | | | | | | | | |Diode|Buzz|Rel| |Auto| ||u?| | |V|Hold|Peek|Max|Min| | | | | | | | |5a|5b|5e|p4|5c|5d|5f|5g|4a|4b|4e|p3|4c|4d|4f|4g|3a|3b|3e|p2|3c|3d|3f|3g|2a|2b|2e|p1|2c|2d|2f|2g|-| | |:|1c|1d|1f|1g| |AC| |%?| | |DC| | | | | | | | | | | | | | | | | |Hz|Ω|k|M| | | | | | | | |n|m|u?|F| | | |A| | |
+|Desk-DMM 17byte (Type ID 0100)|syncro|syncro| | | | | | |Typ0|Typ1|Typ0|Typ0| | | | | | | | | |Diode|Buzz|Rel| |Auto| ||u?| | |V|Hold|Peak|Max|Min| | | | | | | | |5a|5b|5e|p4|5c|5d|5f|5g|4a|4b|4e|p3|4c|4d|4f|4g|3a|3b|3e|p2|3c|3d|3f|3g|2a|2b|2e|p1|2c|2d|2f|2g|-| | |:|1c|1d|1f|1g| |AC| |%?| | |DC| | | | | | | | | | | | | | | | | |Hz|Ω|k|M| | | | | | | | |n|m|u?|F| | | |A| | |
 
 <-- Byte 0 - scroll -  Byte 17-->
 
 The first three DMMs are confirmed, Number four basis is not tested yet
-H.V: High Voltage Arrow
+<pre><code>D1a to D5g = 1a - 5g
+H.V:       = High Voltage Arrow</code></pre>
