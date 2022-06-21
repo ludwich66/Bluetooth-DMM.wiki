@@ -54,14 +54,13 @@ Cover:
 "Front_1":https://github.com/ludwich66/Bluetooth-DMM/blob/main/IMG_20201221_132459599.jpg
 
 Display Clamp-DMM Typ (1): 
-!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display Typ (1))!
-
-Display Multimeter Typ (2):
-!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(Display Typ (2))!
-
-Display Multimeter Typ (3)):
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(3)_720.png(Display Typ (3))!
 
+Display Small-Multimeter Typ (2):
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(Display Typ (2))!
+
+Display Big-Multimeter Typ (3):
+!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display Typ (1))!
 
 
 PCB:
