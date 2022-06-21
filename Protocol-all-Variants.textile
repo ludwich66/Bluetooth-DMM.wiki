@@ -30,9 +30,9 @@ Notification handle = 0x0009 value: 1b 84 70 b1 49 6a 9f 3c 66 aa 3b </code></pr
 4. Bitmatrix:
 *UNWRAPPED*
 
-1: Input Byte
-2: XOR decrypt
-3: Bitwyse Segment Order
+Step 1: Input Byte (rawdata gatt)
+Step 2: XOR decrypt 
+Step 3: Bitwyse Payload representation
 
 <-- scroll -->
 
