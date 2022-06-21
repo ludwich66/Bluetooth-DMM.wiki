@@ -42,12 +42,9 @@ Under development:
 "15-06-2022 V1.05":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases/tag/WPFRelease1.05
 
 *3. Technical Data*
-
 "Technical-Data-Clamp-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(1)
 "Technical-Data-Small-Multimeter (2)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Small-Multimeter-(2)
 "Technical-Data-Multimeter (3)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Multimeter-(3)
-
-
 
 *4. Partlist Multimeter*
 "Parts of Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Partlist-Multimeter
