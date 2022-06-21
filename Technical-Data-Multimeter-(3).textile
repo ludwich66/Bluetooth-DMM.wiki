@@ -2,8 +2,6 @@ Display (1)
 
 !https://user-images.githubusercontent.com/12202733/174895991-b87ddfbd-276a-4976-9eee-999932979b22.jpg!
 
-!https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(1)_720.png(Display (1))!
-
 | Function     | Range                            | Accuracy   |
 | DC Voltage   | 60mV/600mV/6V/60V/600V/1000V     | ±(0.5%+3)  |
 | AC Voltage   | 60mV/600mV/6V/60V/600V/750V      | ±(1%+3)    |
