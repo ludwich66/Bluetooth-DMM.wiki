@@ -1,5 +1,3 @@
-Display (2)
-
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(2)_720.png(Display (2))!
 
 | Function     | Range                            | Accuracy   |
