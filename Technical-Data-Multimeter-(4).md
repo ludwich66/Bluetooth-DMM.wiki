@@ -1,5 +1,4 @@
-
-![disp5566](https://user-images.githubusercontent.com/12202733/174887400-162df273-54fc-4de4-a3d9-b1fad4f4cc07.jpg)
+![](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(4).jpg)
 
 |Funktion | Palette | Accuracy |
 |-- | -- | --|
