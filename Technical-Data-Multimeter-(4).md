@@ -1,4 +1,5 @@
 ![](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(4).jpg)
+
 28 Unitsymbols
 4*7 Digits + 2*1 + 5 Points
 4*7 Digits
