@@ -1,8 +1,8 @@
 ![](https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(4).jpg)
 
 28 Unitsymbols
-4*7 Digits + 2*1 + 5 Points
-4*7 Digits
+4 * 7 Digits + 2 * 1 + 5 Points
+4 * 7 Digits
 (80 Element Bargraph)
 Complete with Bargraph = 175 Bits payload = 21 Byte (other mapping?); Only 17 Byte in Protocol available
 Complete without Bargraph = 91 Bits = 11 Byte 
