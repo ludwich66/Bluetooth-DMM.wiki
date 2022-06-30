@@ -10,7 +10,11 @@ Example of a saved File<br>
 **TimeOut/SleepMode:** Disable 15 Minutes Timout before take along-range measurement!<br>
 
 * Clamp-Multimeter (1):<br>
-<img width="291" alt="image" src="https://user-images.githubusercontent.com/12202733/176691368-cede0c06-2c3b-4cee-8823-fb08d2eba4f9.png"><br>
+`(12) Auto Power Off`<br>
+`1. The product automatically powers off after 15 minutes of inactivity;`<br>
+`2. The built-in-beeper beeps 5 times 1 minute before power off;`<br>
+`3. To restart the product, press SELECT button;`<br>
+`4. To disable the Auto Power Off function, hold down the Hz / NCV button when turning on the product, you will hear five beeps if you have successfully disabled the function.`<br>
 
 * Small-Multimeter (2):<br>
 `Push this button over 2 seconds to turn on or turn off the product.`<br>
@@ -23,10 +27,8 @@ Example of a saved File<br>
 `Turn off the product at this position`<br>
 `* The product automatically powers off after 15 minutes of inactivity`<br>
 `* The built-in beeper beeps 5 times 1 minute before auto power off`<br>
-`* To restart the product from auto power off, press the SEL Button or`<br> 
-`  turn the rotary switch back to the OFF position and then to a needed position`<br>
-`* To disable the Auto-Power-Off function, hold down the SEL button when turning `<br>
-`  on the product, you will hear five beeps if you have successfully disabled the function.`<br>
+`* To restart the product from auto power off, press the SEL Button or turn the rotary switch back to the OFF position and then to a needed position`<br>
+`* To disable the Auto-Power-Off function, hold down the SEL button when turning on the product, you will hear five beeps if you have successfully disabled the function.`<br>
 
 _Desk-Multimeter (4)<br>_
 
