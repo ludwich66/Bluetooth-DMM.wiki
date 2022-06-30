@@ -7,7 +7,8 @@ Example of a saved File<br>
 `Comment:<br>`
 `单位为 = the Unit is: °C<br>`<br><br>
 
-**TimeOut / SleepMode / Auto-Power-Off** Disable 15 Minutes Timout before take along-range measurement!<br>
+**TimeOut / SleepMode / Auto-Power-Off**<br>
+Disable 15 Minutes Timout before take along-range measurement!<br>
 
 * Clamp-Multimeter (1):<br>
 `(12) Auto Power Off`<br>
