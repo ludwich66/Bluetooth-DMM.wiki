@@ -16,7 +16,13 @@ Example of a saved File<br>
 <img width="302" alt="image" src="https://user-images.githubusercontent.com/12202733/176690760-446b30a9-ae73-4a44-97fc-f81ba7713d8f.png"><br>
 
 * Big-Multimeter (3):<br>
-<img width="401" alt="image" src="https://user-images.githubusercontent.com/12202733/176691023-b994e6c8-a4de-40ea-aac3-e014fd3bb201.png"><br>
+`Turn off the product at this position`<br>
+`* The product automatically powers off after 15 minutes of inactivity`<br>
+`* The built-in beeper beeps 5 times 1 minute before auto power off`<br>
+`* To restart the product from auto power off, press the SEL Button or`<br> 
+`  turn the rotary switch back to the OFF position and then to a needed position`<br>
+`* To disable the Auto-Power-Off function, hold down the SEL button when turning `<br>
+`  on the product, you will hear five beeps if you have successfully disabled the function`<br>
 
 _Desk-Multimeter (4)<br>_
 
