@@ -39,7 +39,7 @@ Under development:
 
 *2d. Bluetooth-DMM-For-Windows from webspiderteam*
 "Bluetooth-DMM-For-Windows":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows
-"Releaseoverview":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases
+"Release Page":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases
 
 *3. Technical Data*
 "Technical-Data-Clamp-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(1)
