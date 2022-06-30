@@ -13,7 +13,11 @@ Example of a saved File<br>
 <img width="291" alt="image" src="https://user-images.githubusercontent.com/12202733/176691368-cede0c06-2c3b-4cee-8823-fb08d2eba4f9.png"><br>
 
 * Small-Multimeter (2):<br>
-<img width="302" alt="image" src="https://user-images.githubusercontent.com/12202733/176690760-446b30a9-ae73-4a44-97fc-f81ba7713d8f.png"><br>
+`Push this button over 2 seconds to turn on or turn off the product.`<br>
+`The product automatically powers off after 15 minutes of inactivity and the built-in beeper beeps 5 times 1 minute before auto power off.`<br>
+`To cancel auto power off, push NCV before turning on the product, after 5 beeps to cancel the auto power off successfully.`<br>
+`Short push this button to open Bluetooth Bluetooth symbol shows on the screen means Bluetooth function opened , can link to E-bull app on the mobile.`<br>
+`Short push again to turn off this function.`<br>
 
 * Big-Multimeter (3):<br>
 `Turn off the product at this position`<br>
@@ -22,7 +26,7 @@ Example of a saved File<br>
 `* To restart the product from auto power off, press the SEL Button or`<br> 
 `  turn the rotary switch back to the OFF position and then to a needed position`<br>
 `* To disable the Auto-Power-Off function, hold down the SEL button when turning `<br>
-`  on the product, you will hear five beeps if you have successfully disabled the function`<br>
+`  on the product, you will hear five beeps if you have successfully disabled the function.`<br>
 
 _Desk-Multimeter (4)<br>_
 
