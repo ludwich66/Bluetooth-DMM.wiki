@@ -7,7 +7,11 @@ Example Temperature:
 
 Comment:
 单位为 = the Unit is: °C
-TimeOut: Multimeter went after 15 Minutes in SleepMode --> To do, exact measure
+
+TimeOut/SleepMode: Disable 15 Minutes Timout before long-range measurement
+
+
+
 
 There are Settings in Menu "Setting" for:
 
