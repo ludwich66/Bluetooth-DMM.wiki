@@ -86,7 +86,7 @@ PCB:
 *7. File Export*
 "File Export":https://github.com/ludwich66/Bluetooth-DMM/wiki/File-Export
 
-*8. Sources YouTube / Web*
+*8. Sources and finds on the BT-DMM family on YouTube / Web*
 "Darren Walker, ANENG 9002 Bluetooth CHEAP-O Multimeter Review & Teardown!":https://www.youtube.com/watch?v=JdaM5EC39Rk&t=68s
 "Darren Walker, ANENG V05B CHEAP-O Multimeter Review & Teardown!":https://www.youtube.com/watch?v=YmWRwvmwYts&t=34s
 "mysku.me-Blog 1 rus":https://mysku.me/blog/aliexpress/82493.html
