@@ -9,11 +9,11 @@
 
 
 
-*2. Delivered Software Versions*
-e-Bull (Apple iOS) <br>
+*2. Software Versions*
+Delivered e-Bull (Apple iOS) <br>
 * 1.2
 
-Bluetooth DMM (Android)
+Delivered Bluetooth DMM (Android)
 "apkpure (Android)":https://apkpure.com/de/bluetooth-dmm/com.yscoco.wyboem/versions
 * 1.0.11
 * 1.0.13 (22/12/2020) (Chinese/English)
@@ -30,7 +30,7 @@ Bluetooth DMM (Android)
 THX 2 Andrzej for the Encoding Sample in <br>
 "Perlcode":https://gist.github.com/anszom/732b5b7dda9ccb624980153dff1d7c1f
 
-Under development:
+Decoder under development:
 *2b. Python Decoder from Shiro-Nek0 (decoder only 06/2022)*
 "Bluetooth-DMM.py (only decoder 06/2022)":https://github.com/Shiro-Nek0/Bluetooth-DMM.py
 
