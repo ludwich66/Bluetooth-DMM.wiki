@@ -38,9 +38,9 @@ Decoder under development:
 "BLE_DMM_Client":https://github.com/840922704/BLE_DMM_Client
 "Release Page":https://github.com/840922704/BLE_DMM_Client/releases
 
-*2d. Bluetooth-DMM-For-Windows from webspiderteam*
+*2d. Bluetooth-DMM-For-Windows (actual V1.08 07-07-2020) from webspiderteam*
 "Bluetooth-DMM-For-Windows":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows
-"Release Page":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases
+"Release Page":https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases 
 
 *3. Technical Data*
 "Technical-Data-Clamp-Multimeter (1)":https://github.com/ludwich66/Bluetooth-DMM/wiki/Technical-Data-Clamp-Multimeter-(1)
