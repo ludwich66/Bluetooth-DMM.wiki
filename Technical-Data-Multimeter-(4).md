@@ -18,9 +18,9 @@ Complete without Bargraph = 91 Bits = 11 Byte
 |AC (A) | 1,9999 A/19,999 A | ±(0.8% + 30)|
 |AC (mA) | 19,999 mA/199,99 mA | ±(0.8% + 10)|
 |Widerstand (Ω) | 199.99Ω | ±(0.5% + 3)|
-|Widerstand (KOHM) | 1,9999 kohm/19,999 kohm/199,99 kohm | ±(0.2% + 3)|
-|Widerstand (MOHM) | 1,9999 MOHM/19,999 MOHM | ±(1.0% + 3)|
-|Widerstand (MOHM) | 199,99 MOHM | ±(5.0% + 5)|
+|Widerstand (kΩ) | 1,9999 kohm/19,999 kohm/199,99 kohm | ±(0.2% + 3)|
+|Widerstand (MΩ) | 1,9999 MOHM/19,999 MOHM | ±(1.0% + 3)|
+|Widerstand (MΩ) | 199,99 MOHM | ±(5.0% + 5)|
 |Kapazität | 9,999 nF | ±(5.0% + 20)|
 |Kapazität | 99,99 nF/999,9 nF/9.999 uf/99.99 uf/999.9μF | ±(2.0% + 5)|
 |Kapazität | 9,999 mF | ±(5.0% + 5)|
