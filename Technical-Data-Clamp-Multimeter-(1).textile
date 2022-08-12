@@ -40,5 +40,6 @@
 | TimeOut:     | 15 Min // OFF                    |            |
 | Update Rate: | 1/3 Second                       |            |
 | TrueRMS:     | yes                              |            |
-| Fuse         | 20mm Ceramic 10A                 |            |
-| Fuse         | 20mm Ceramic 600mA               |            |
+
+??| Fuse         | 20mm Ceramic 10A                 |            |
+??| Fuse         | 20mm Ceramic 600mA               |            |
