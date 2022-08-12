@@ -26,7 +26,7 @@
 | DiodeTest    | yes   LED all Colors             |            |
 | Continuity   | yes                              |            |
 | NCV Test:    | yes PowerCordSearcher            |            |
-| Bluetooth:   | yes                              |            |
+| Bluetooth:   | yes BTLE                         |            |
 | Counts:      | 6000                             |            |
 | Power:       | 2 AAA Micro                      |            |
 | Low Bat Ind. | yes                              |            |
