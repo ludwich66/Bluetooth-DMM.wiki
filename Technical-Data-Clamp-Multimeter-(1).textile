@@ -1,6 +1,5 @@
 !https://github.com/ludwich66/Bluetooth-DMM/blob/main/Display_(3)_720.png(Display (3))!
 
-|todo wrong info|
 | Function     | Range                            | Accuracy   |
 | DC Voltage   | 6V/60V/600V                      | ±(0.5%+3)  |
 | AC Voltage   | 6V/60V/600V                      | ±(1%+3)    |
@@ -23,7 +22,7 @@
 | Frequency    | 99.99kHz                         | ±(0.1%+2)  |
 | Frequency    | 999.9kHz                         | ±(0.1%+2)  |
 | Frequency    | 9.999MHz                         | ±(0.1%+2)  |
-| Duty Cycle   |  1%~99%           Res. 0,1%      | ±(0.1%+2)  |
+| Duty Cycle   | 1%~99%            Res. 0,1%      | ±(0.1%+2)  |
 | Temp intern  | (-30°C - 1000°C)  Res. 1°C       | ±(2.5%+5)  |
 | Temp extern  | Cr/Ni Sensor                     |            |
 | DiodeTest    | yes   LED all Colors             |            |
@@ -38,8 +37,8 @@
 | Counts:      | 6000                             |            |
 | Power:       | 2 AA Mignon                      |            |
 | Low Bat Ind. | yes                              |            |
-| TimeOut:     | 15 Min                           |            |
+| TimeOut:     | 15 Min // OFF                    |            |
 | Update Rate: | 1/3 Second                       |            |
 | TrueRMS:     | yes                              |            |
-| Fuse         |          20mm Ceramic 10A        |            |
-| Fuse         |          20mm Ceramic 600mA      |            |
+| Fuse         | 20mm Ceramic 10A                 |            |
+| Fuse         | 20mm Ceramic 600mA               |            |
