@@ -34,3 +34,8 @@
 | Update Rate: | 1/3 Second                       |            |
 |Flashlight    | yes                              |            |
 | Fuse         |          10mm Ceramic 10A        |            |
+
+Disable TimeOut: Hold NCV-Button, Push OFF/ON-Button --> Response 5 Beeps/TimeOut is OFF
+AC / DC measurement > 0,8V
+MeasureTime >2A = 3Seconds
+Beep < 50 Ω
