@@ -35,8 +35,6 @@
 |Flashlight    | yes                              |            |
 | Fuse         |          10mm Ceramic 10A        |            |
 
-To create an anchor to a heading in github flavored markdown. Add - characters between each word in the heading and wrap the value in parens (#some-markdown-headig) so your link should look like so:ng) so your link should look like so:
-g) so your link should look like so:
 
 [Timeout_Small_DMM](#Disable TimeOut:) Hold NCV-Button, Push OFF/ON-Button --> Response 5 Beeps/TimeOut is OFF
 AC / DC measurement > 0,8V
