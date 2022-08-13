@@ -39,4 +39,7 @@
 
 AC / DC measurement > 0,8V
 MeasureTime >2A = 3Seconds
+
+<a id="Timeout_Small_DMM"></a> texte
+
 Beep < 50 Ω
