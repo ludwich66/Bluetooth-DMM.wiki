@@ -7,6 +7,7 @@
 | Big-Multimeter (3): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|
 | Desk-Multimeter (4): <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/174156738-0fe0e595-da55-426b-b31d-7fd7389190ce.png">|Aneng AN999S||ZOYI ZT-5566S||
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/12202733/189616680-0fa92d5b-1cdf-4398-ad83-68088376cebc.png">
+
 Q: https://lab.fawno.com/en/2021/02/08/multimetros-zoyi-cortesia-de-zotek-instruments/
 
 
