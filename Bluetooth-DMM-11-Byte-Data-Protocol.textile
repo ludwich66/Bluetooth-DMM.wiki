@@ -1,4 +1,4 @@
-
+OLD
 "moved to":https://github.com/ludwich66/Bluetooth-DMM/wiki/Protocol-all-Variants
 
 *First Decoder made from user "anszom"*
