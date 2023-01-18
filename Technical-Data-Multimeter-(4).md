@@ -9,7 +9,7 @@ Complete without Bargraph = 91 Bits = 11 Byte
 
 |Funktion | Palette | Accuracy |
 |-- | -- | --|
-|DC spannung (V) | 1,9999 V/19,999 V/19,999 V/1000,0 V | ±(0.05% + 3)|
+|DC spannung (V) | 1,9999 V/19,999 V/199,99 V/1000,0 V | ±(0.05% + 3)|
 |DC spannung (mV) | 19,999 mV/199,99 mV | ±(0.05% + 3)|
 |AC spannung (V) | 1,9999 V/19,999 V/199,99 V/750,0 V | ±(0.3% + 3|
 |AC spannung (mV) | 19,999 mV/199,99 mV | ±(0.3% + 3|
