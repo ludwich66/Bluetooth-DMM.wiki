@@ -106,6 +106,7 @@ https://zotektools.com/products/zt-5566s/
 "Aneng AN999S - Eletrônica e Tecnologia":https://www.youtube.com/watch?v=Wf3G5CQbaTQ
 "Disassembly 5566S":https://baike.baidu.com/tashuo/browse/content?id=e3ce132513ee54e731416f90
 https://justanotherelectronicsblog.com/?p=930
+https://m5.8266.de/?msel=stip_bt_dmm (ESP32)
 https://github.com/riktw/AN9002_info
 https://github.com/webspiderteam/Bluetooth-DMM-For-Windows/releases
 https://github.com/Shiro-Nek0/Bluetooth-DMM.py
