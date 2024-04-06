@@ -2,10 +2,10 @@
 
 *1. Analyse the Bluetooth DMM Multimeter Zotek Family*
 
-| Clamp-Multimeter (1): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ||
-| Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B||
-| Big-Multimeter (3): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|
-| Desk-Multimeter (4): |Aneng AN999S||ZOYI ZT-5566S||
+| Clamp-Multimeter (1): |Aneng ST207 |BSIDE ZT-5BQ |ZOYI ZT-5BQ|||
+| Small-Multimeter (2): |Aneng V05B |BSIDE ZT-5B |ZOYI ZT-5B|||
+| Big-Multimeter (3): |Aneng 9002 |BSIDE ZT-300AB |ZOYI ZT-300AB |BABATools AD900|HOKI-M9|
+| Desk-Multimeter (4): |Aneng AN999S||ZOYI ZT-5566S|||
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/12202733/189616680-0fa92d5b-1cdf-4398-ad83-68088376cebc.png">
 
 Q: https://lab.fawno.com/en/2021/02/08/multimetros-zoyi-cortesia-de-zotek-instruments/
